@@ -2023,6 +2023,14 @@
           "role": "alternate",
           "level": 60,
           "race": "Gnome"
+        },
+        {
+          "name": "Tsukuyomi",
+          "class": "Enchanter",
+          "race": "High Elf",
+          "level": 17,
+          "character_id": "fcc307ca-1480-411a-bb9d-ad726bcec5c8",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2024-10-24 03:14:37",
