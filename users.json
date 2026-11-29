@@ -1571,6 +1571,14 @@
           "role": "main",
           "level": 65,
           "race": "High Elf"
+        },
+        {
+          "name": "Sslippy",
+          "class": "Monk",
+          "race": "Iksar",
+          "level": 22,
+          "character_id": "850ccfb4-fa1c-403b-8c98-0d2cc4a55556",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-02-08 01:03:50",
