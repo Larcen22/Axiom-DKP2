@@ -5857,6 +5857,14 @@
           "role": "main",
           "level": 65,
           "race": "Ogre"
+        },
+        {
+          "name": "Brava",
+          "class": "Bard",
+          "race": "Vah Shir",
+          "level": 18,
+          "character_id": "cc83b42d-e4f7-4731-aaf8-d6c826785f4e",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2025-01-19 09:01:20",
