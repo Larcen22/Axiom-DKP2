@@ -20365,6 +20365,24 @@
       "transaction_amount": 11,
       "reason": "Achievement: MR120",
       "date": "2026-11-21T23:02:51.847653+00:00"
+    },
+    {
+      "transaction_id": "5f8ce660-a6f2-461b-88a6-5135ef7daec0",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "username": "Gnomocidal",
+      "type": "Level65",
+      "transaction_amount": 15,
+      "reason": "Achievement: Level65",
+      "date": "2026-12-01T01:18:26.563075+00:00"
+    },
+    {
+      "transaction_id": "31b75957-dfce-4cae-aa89-57e7262eee1d",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "username": "Gnomocidal",
+      "type": "AA200",
+      "transaction_amount": 25,
+      "reason": "Achievement: AA200",
+      "date": "2026-12-01T01:18:46.482145+00:00"
     }
   ]
 }
