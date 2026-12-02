@@ -305445,6 +305445,36 @@
       "unclaimed": [],
       "channel_id": "1576044751335989359",
       "summary_message_id": "1576044773587030104"
+    },
+    {
+      "raid_name": "Earth B Rathe Council on time",
+      "date": "2026-12-01",
+      "raid_id": "d809949a-e2e5-4810-a025-0b58c4d66633",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1577496982346403840",
+      "summary_message_id": "1577496995247947807"
+    },
+    {
+      "raid_name": "Earth B Rathe Council 1",
+      "date": "2026-12-01",
+      "raid_id": "3cd5dfa0-f172-4f44-a7d7-03fe4f797de8",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1577497010964004974",
+      "summary_message_id": "1577497024285114429"
+    },
+    {
+      "raid_name": "Earth B Rathe Council 2",
+      "date": "2026-12-01",
+      "raid_id": "6634e814-9ce0-4911-809e-9a4d9ea16888",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1577497039070044322",
+      "summary_message_id": "1577497052215247001"
     }
   ]
 }
