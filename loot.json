@@ -66036,6 +66036,14 @@
       "username_id": "f82efcb6-e245-4438-b7a9-e74bbdac3890",
       "raid_id": "27eedd1a-77e6-45ea-a3fe-d20113f6def1",
       "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Silk Turban Pattern",
+      "character_id": "bf57c216-fa4c-43f2-9e64-1e74cd09eb81",
+      "character_name": "Puarissa",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "d809949a-e2e5-4810-a025-0b58c4d66633",
+      "item_dkp_value": 15
     }
   ]
 }
