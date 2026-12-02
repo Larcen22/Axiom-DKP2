@@ -66068,6 +66068,30 @@
       "username_id": "f82efcb6-e245-4438-b7a9-e74bbdac3890",
       "raid_id": "3cd5dfa0-f172-4f44-a7d7-03fe4f797de8",
       "item_dkp_value": 20
+    },
+    {
+      "item": "Reinforced Mephit Talon",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "3cd5dfa0-f172-4f44-a7d7-03fe4f797de8",
+      "item_dkp_value": 12
+    },
+    {
+      "item": "Blackflame Sphere",
+      "character_id": "b950db09-0c5b-48ef-9a61-945be849e8aa",
+      "character_name": "Pmup",
+      "username_id": "48e73c17-44ef-43ab-8377-0d913761c089",
+      "raid_id": "6634e814-9ce0-4911-809e-9a4d9ea16888",
+      "item_dkp_value": 8
+    },
+    {
+      "item": "Elemental Chain Glove Pattern",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "6634e814-9ce0-4911-809e-9a4d9ea16888",
+      "item_dkp_value": 15
     }
   ]
 }
