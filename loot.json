@@ -66044,6 +66044,22 @@
       "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
       "raid_id": "d809949a-e2e5-4810-a025-0b58c4d66633",
       "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Silk Boot Pattern",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "d809949a-e2e5-4810-a025-0b58c4d66633",
+      "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Boot Mold",
+      "character_id": "ba619a76-a57b-4127-b7ab-f5e1af225dc8",
+      "character_name": "Darien",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "3cd5dfa0-f172-4f44-a7d7-03fe4f797de8",
+      "item_dkp_value": 15
     }
   ]
 }
