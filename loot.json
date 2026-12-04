@@ -66124,6 +66124,14 @@
       "username_id": "9d5992e1-86ca-4cdd-bb60-d964f227edb1",
       "raid_id": "6634e814-9ce0-4911-809e-9a4d9ea16888",
       "item_dkp_value": 35
+    },
+    {
+      "item": "Blaring Horn of Fire",
+      "character_id": "ce6d204f-ae68-430f-b8dd-42b8a27bf754",
+      "character_name": "Tayuya",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
+      "item_dkp_value": 8
     }
   ]
 }
