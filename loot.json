@@ -66132,6 +66132,38 @@
       "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
       "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
       "item_dkp_value": 8
+    },
+    {
+      "item": "Fire Crested Rune",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
+      "item_dkp_value": 18
+    },
+    {
+      "item": "Essence of Fire",
+      "character_id": "a95b58f8-5ce8-41c5-b100-cb288ebf3a5b",
+      "character_name": "Xikikaz",
+      "username_id": "34525db3-d480-4e5e-80f2-b685f43598cf",
+      "raid_id": "ddfe1453-564c-477e-ac37-cc25d85e277c",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Earring of Eternal Flame",
+      "character_id": "cabd29ff-d074-48ac-b516-82cb32cb7783",
+      "character_name": "Yeahbill",
+      "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
+      "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
+      "item_dkp_value": 24
+    },
+    {
+      "item": "Gleaming Mesh Girdle",
+      "character_id": "4b21a7ba-d976-4443-b048-bf0773939793",
+      "character_name": "Balthemal",
+      "username_id": "49be8463-5d98-408f-822f-22249ca1c4a9",
+      "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
+      "item_dkp_value": 30
     }
   ]
 }
