@@ -306121,6 +306121,46 @@
       "unclaimed": [],
       "channel_id": "1577497066178084924",
       "summary_message_id": "1577497111824699393"
+    },
+    {
+      "raid_name": "Fire Rathe Council on time",
+      "date": "2026-12-03",
+      "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1578219576083353621",
+      "summary_message_id": "1578219586484965408"
+    },
+    {
+      "raid_name": "Fire Rathe Council 1",
+      "date": "2026-12-03",
+      "raid_id": "ddfe1453-564c-477e-ac37-cc25d85e277c",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1578219600561045514",
+      "summary_message_id": "1578219614071169066"
+    },
+    {
+      "raid_name": "Fire Rathe Council 2",
+      "date": "2026-12-03",
+      "raid_id": "96ad8ba2-8728-454b-a133-6e52c35d9cba",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1578219627971092551",
+      "summary_message_id": "1578219640344150037"
+    },
+    {
+      "raid_name": "Fire Rathe Council 3",
+      "date": "2026-12-03",
+      "raid_id": "6cc53ecf-be06-4b71-aa95-588134502716",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1578219653606678570",
+      "summary_message_id": "1578219680773177415"
     }
   ]
 }
