@@ -66164,6 +66164,14 @@
       "username_id": "49be8463-5d98-408f-822f-22249ca1c4a9",
       "raid_id": "896b63f3-7846-43cc-a11d-842a41966568",
       "item_dkp_value": 30
+    },
+    {
+      "item": "Tethered Air Cape",
+      "character_id": "e0d8299b-66fd-41bd-b39e-363bd35cfd97",
+      "character_name": "Ayyini",
+      "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+      "raid_id": "8815772f-123a-486e-82b5-5aa9c3ab93f3",
+      "item_dkp_value": 11
     }
   ]
 }
