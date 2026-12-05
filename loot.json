@@ -66172,6 +66172,30 @@
       "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
       "raid_id": "8815772f-123a-486e-82b5-5aa9c3ab93f3",
       "item_dkp_value": 11
+    },
+    {
+      "item": "Elemental Leather Glove Pattern",
+      "character_id": "9fcdcdd8-ddf1-4219-b7a3-2773dd375086",
+      "character_name": "Fastsole",
+      "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
+      "raid_id": "8815772f-123a-486e-82b5-5aa9c3ab93f3",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Woven Steel Sash",
+      "character_id": "a95b58f8-5ce8-41c5-b100-cb288ebf3a5b",
+      "character_name": "Xikikaz",
+      "username_id": "34525db3-d480-4e5e-80f2-b685f43598cf",
+      "raid_id": "8815772f-123a-486e-82b5-5aa9c3ab93f3",
+      "item_dkp_value": 35
+    },
+    {
+      "item": "Prismatic Belt of the Queztocatal",
+      "character_id": "ce6d204f-ae68-430f-b8dd-42b8a27bf754",
+      "character_name": "Tayuya",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
+      "item_dkp_value": 1
     }
   ]
 }
