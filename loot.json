@@ -66220,6 +66220,30 @@
       "username_id": "aeb99d69-3cab-4b79-bf79-51ca21d5bc06",
       "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Gleaming Pendant of Xegony",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "0e2ca1d7-b3b2-41d1-ac13-5af13d8314c0",
+      "item_dkp_value": 8
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "bb9ff6cf-63f1-4722-88dd-b2f1c076c588",
+      "character_name": "elementaal",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "8dcbc377-7e2b-4050-924b-c81a9230808b",
+      "item_dkp_value": 35
+    },
+    {
+      "item": "Elemental Silk Sleeve Pattern",
+      "character_id": "262a1c2b-93ab-4457-aa82-a5e0f77310cb",
+      "character_name": "Sylex",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "8dcbc377-7e2b-4050-924b-c81a9230808b",
+      "item_dkp_value": 23
     }
   ]
 }
