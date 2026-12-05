@@ -306881,6 +306881,15 @@
       "unclaimed": [],
       "channel_id": "1578219653606678570",
       "summary_message_id": "1578219680773177415"
+    },
+    {
+      "raid_name": "Air on time",
+      "date": "2026-12-04",
+      "raid_id": "8bf0cce9-a669-41b5-8b98-d705638cde69",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1578582014762680492"
     }
   ]
 }
