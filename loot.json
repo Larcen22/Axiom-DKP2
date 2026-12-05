@@ -66196,6 +66196,30 @@
       "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
       "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Resplendent Epaulets",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Elemental Silk Turban Pattern",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
+      "item_dkp_value": 10
+    },
+    {
+      "item": "Heavy Bludgeoner",
+      "character_id": "60d79896-7c03-4f4d-b424-232216fbc928",
+      "character_name": "Poppernug",
+      "username_id": "aeb99d69-3cab-4b79-bf79-51ca21d5bc06",
+      "raid_id": "23569f3a-a09b-4f9c-9c50-013b5b3ded64",
+      "item_dkp_value": 1
     }
   ]
 }
