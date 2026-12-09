@@ -11463,7 +11463,7 @@
           "name": "Googly",
           "class": "Necromancer",
           "race": "Iksar",
-          "level": 64,
+          "level": 65,
           "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
           "role": "main"
         },
@@ -11471,7 +11471,7 @@
           "name": "Gargalondies",
           "class": "Enchanter",
           "race": "High Elf",
-          "level": 26,
+          "level": 38,
           "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
           "role": "alternate"
         }
