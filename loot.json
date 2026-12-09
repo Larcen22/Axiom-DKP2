@@ -66244,6 +66244,14 @@
       "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
       "raid_id": "8dcbc377-7e2b-4050-924b-c81a9230808b",
       "item_dkp_value": 23
+    },
+    {
+      "item": "Symbol of the Swirling Maelstrom",
+      "character_id": "ce6d204f-ae68-430f-b8dd-42b8a27bf754",
+      "character_name": "Tayuya",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "772f966a-3f6b-469d-88ff-e6447adb91f3",
+      "item_dkp_value": 1
     }
   ]
 }
