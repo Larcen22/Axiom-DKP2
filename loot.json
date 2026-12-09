@@ -66276,6 +66276,38 @@
       "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
       "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
       "item_dkp_value": 60
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "60d79896-7c03-4f4d-b424-232216fbc928",
+      "character_name": "Poppernug",
+      "username_id": "aeb99d69-3cab-4b79-bf79-51ca21d5bc06",
+      "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
+      "item_dkp_value": 26
+    },
+    {
+      "item": "Moss Encrusted Band",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
+      "item_dkp_value": 37
+    },
+    {
+      "item": "Elemental Bracer Mold",
+      "character_id": "6c951ee0-00d8-4843-b3bf-6ab9f0b5a9c2",
+      "character_name": "Jhena",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
+      "item_dkp_value": 18
+    },
+    {
+      "item": "Elemental Chain Bracelet Pattern",
+      "character_id": "a53740b9-5310-4c76-bc27-533d03beb7c4",
+      "character_name": "Neki",
+      "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
+      "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
+      "item_dkp_value": 21
     }
   ]
 }
