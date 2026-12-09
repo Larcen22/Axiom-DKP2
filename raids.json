@@ -308269,6 +308269,16 @@
       "unclaimed": [],
       "channel_id": "1580028558649327616",
       "summary_message_id": "1580028597211762760"
+    },
+    {
+      "raid_name": "First Kill: Xegony",
+      "date": "2026-12-08",
+      "raid_id": "cd18ba16-e9b9-4650-8dca-5e38f3ea4cdd",
+      "raid_dkp_value": 4,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580060245026406580",
+      "summary_message_id": "1580060256762069095"
     }
   ]
 }
