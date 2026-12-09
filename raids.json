@@ -307891,6 +307891,36 @@
       "unclaimed": [],
       "channel_id": "1578654245635366943",
       "summary_message_id": "1578654257731731599"
+    },
+    {
+      "raid_name": "Air Xegony on time",
+      "date": "2026-12-08",
+      "raid_id": "772f966a-3f6b-469d-88ff-e6447adb91f3",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580028472171175996",
+      "summary_message_id": "1580028483499851907"
+    },
+    {
+      "raid_name": "Air Xegony 1",
+      "date": "2026-12-08",
+      "raid_id": "4f9fa3e0-1248-48fa-b43d-c99e23ea00b2",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580028499136086128",
+      "summary_message_id": "1580028514583716061"
+    },
+    {
+      "raid_name": "Air Xegony 2",
+      "date": "2026-12-08",
+      "raid_id": "8be94b22-41d8-4188-a74a-ac88ce0c67a4",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580028529159045292",
+      "summary_message_id": "1580028543440650291"
     }
   ]
 }
