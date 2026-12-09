@@ -20446,6 +20446,15 @@
       "transaction_amount": 5,
       "reason": "Achievement: AA25",
       "date": "2026-12-08T02:06:49.745799+00:00"
+    },
+    {
+      "transaction_id": "3fafdbd3-0529-4bc1-b547-1df8f1a88a9d",
+      "username_id": "f77e2b93-8666-46fd-85c4-230971284542",
+      "username": "Feldin",
+      "type": "Adjustment",
+      "transaction_amount": -484,
+      "reason": "Removed From Guild",
+      "date": "2026-12-09T18:02:58.768651+00:00"
     }
   ]
 }
