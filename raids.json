@@ -307014,7 +307014,6 @@
         }
       ],
       "unclaimed": [],
-      "channel_id": "1578582014762680492",
       "summary_message_id": "1578582026838343761"
     },
     {
@@ -307189,7 +307188,6 @@
         }
       ],
       "unclaimed": [],
-      "channel_id": "1578582066680037537",
       "summary_message_id": "1578582081875873923"
     },
     {
@@ -307372,7 +307370,6 @@
         }
       ],
       "unclaimed": [],
-      "channel_id": "1578582098069954630",
       "summary_message_id": "1578582112825770088"
     },
     {
@@ -307547,7 +307544,6 @@
         }
       ],
       "unclaimed": [],
-      "channel_id": "1578582129288290367",
       "summary_message_id": "1578582144605888523"
     },
     {
@@ -307718,7 +307714,6 @@
         }
       ],
       "unclaimed": [],
-      "channel_id": "1578637193961021500",
       "summary_message_id": "1578637204710756353"
     },
     {
@@ -308830,7 +308825,38 @@
       "raid_dkp_value": 1,
       "attendees": [],
       "unclaimed": [],
-      "channel_id": "1580740986949075005"
+      "channel_id": "1580740986949075005",
+      "summary_message_id": "1580740998936399893"
+    },
+    {
+      "raid_name": "Earth B 1",
+      "date": "2026-12-10",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580741036739788963",
+      "summary_message_id": "1580741051348422857"
+    },
+    {
+      "raid_name": "Earth B 2",
+      "date": "2026-12-10",
+      "raid_id": "8e2fe55b-79d1-49e5-afee-d6b32ca68e10",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580741066842443836",
+      "summary_message_id": "1580741079681081445"
+    },
+    {
+      "raid_name": "Earth B 3",
+      "date": "2026-12-10",
+      "raid_id": "e3fcddf1-9017-4da5-a556-f2fee12981b1",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580741094667456723",
+      "summary_message_id": "1580741108516790303"
     }
   ]
 }
