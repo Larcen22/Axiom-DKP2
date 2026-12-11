@@ -308822,6 +308822,15 @@
       "unclaimed": [],
       "channel_id": "1580060245026406580",
       "summary_message_id": "1580060256762069095"
+    },
+    {
+      "raid_name": "Earth B on time",
+      "date": "2026-12-10",
+      "raid_id": "be623034-f4db-4670-8207-1940e88dc4cd",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1580740986949075005"
     }
   ]
 }
