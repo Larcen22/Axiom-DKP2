@@ -66404,6 +66404,22 @@
       "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
       "raid_id": "8e2fe55b-79d1-49e5-afee-d6b32ca68e10",
       "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Silk Glove Pattern",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "e3fcddf1-9017-4da5-a556-f2fee12981b1",
+      "item_dkp_value": 11
+    },
+    {
+      "item": "Mask of the Insightful",
+      "character_id": "3ec95bb2-7b83-4ca1-90ba-e2b492d18a4e",
+      "character_name": "Kiladyen",
+      "username_id": "ef9b2d9f-c471-4f72-84a0-23d8cf17361a",
+      "raid_id": "e3fcddf1-9017-4da5-a556-f2fee12981b1",
+      "item_dkp_value": 19
     }
   ]
 }
