@@ -66308,6 +66308,14 @@
       "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
       "raid_id": "9beccf32-c2c0-4278-a068-cbb2be1270c1",
       "item_dkp_value": 21
+    },
+    {
+      "item": "Elemental Helm Mold",
+      "character_id": "6c951ee0-00d8-4843-b3bf-6ab9f0b5a9c2",
+      "character_name": "Jhena",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "be623034-f4db-4670-8207-1940e88dc4cd",
+      "item_dkp_value": 16
     }
   ]
 }
