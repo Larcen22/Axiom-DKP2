@@ -66380,6 +66380,30 @@
       "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
       "raid_id": "8e2fe55b-79d1-49e5-afee-d6b32ca68e10",
       "item_dkp_value": 24
+    },
+    {
+      "item": "Mantle of Flame Wisdom",
+      "character_id": "b13cac2b-d751-44d6-9470-202e55211da1",
+      "character_name": "Saldien",
+      "username_id": "ef9b2d9f-c471-4f72-84a0-23d8cf17361a",
+      "raid_id": "8e2fe55b-79d1-49e5-afee-d6b32ca68e10",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Elemental Silk Turban Pattern",
+      "character_id": "262a1c2b-93ab-4457-aa82-a5e0f77310cb",
+      "character_name": "Sylex",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "be623034-f4db-4670-8207-1940e88dc4cd",
+      "item_dkp_value": 17
+    },
+    {
+      "item": "Elemental Silk Turban Pattern",
+      "character_id": "cabd29ff-d074-48ac-b516-82cb32cb7783",
+      "character_name": "Yeahbill",
+      "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
+      "raid_id": "8e2fe55b-79d1-49e5-afee-d6b32ca68e10",
+      "item_dkp_value": 15
     }
   ]
 }
