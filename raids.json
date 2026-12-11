@@ -309429,7 +309429,28 @@
       "raid_dkp_value": 1,
       "attendees": [],
       "unclaimed": [],
-      "channel_id": "1581082992095404185"
+      "channel_id": "1581082992095404185",
+      "summary_message_id": "1581083006427332670"
+    },
+    {
+      "raid_name": "Rathe Council 3",
+      "date": "2026-12-11",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581083031345700994",
+      "summary_message_id": "1581083045795078195"
+    },
+    {
+      "raid_name": "First Kill: Rathe Council",
+      "date": "2026-12-11",
+      "raid_id": "76211443-ac83-4df5-a743-84cf42986721",
+      "raid_dkp_value": 4,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581083751067156540",
+      "summary_message_id": "1581083763843268882"
     }
   ]
 }
