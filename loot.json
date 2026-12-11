@@ -66316,6 +66316,22 @@
       "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
       "raid_id": "be623034-f4db-4670-8207-1940e88dc4cd",
       "item_dkp_value": 16
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "c52cdb1c-e475-442c-983a-2ca19d6f6381",
+      "character_name": "Redonkulous",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Elemental Silk Glove Pattern",
+      "character_id": "cc849767-33a3-471f-a4b0-e727df73c6fc",
+      "character_name": "Rawket",
+      "username_id": "5626495f-436a-437b-9853-24b473c89494",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 20
     }
   ]
 }
