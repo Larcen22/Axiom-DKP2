@@ -191,11 +191,11 @@ Danshir,Shirow,Shaman,60,Iksar,alternate,officer,85,671,586,2024-10-25 22:52:57,
 Danshir,Lonnlarcan,Druid,60,Wood Elf,alternate,officer,85,671,586,2024-10-25 22:52:57,
 Danshir,Hadrhune,Magician,65,Dark Elf,main,officer,85,671,586,2024-10-25 22:52:57,
 Danshir,Ahrimin,Ranger,51,Wood Elf,alternate,officer,85,671,586,2024-10-25 22:52:57,
-Darkochanter,Darkoranger,Ranger,1,Wood Elf,alternate,member,401,1035,634,2025-11-02 23:20:30,2025-12-06 02:37:22
-Darkochanter,Darkochanter,Enchanter,60,High Elf,main,member,401,1035,634,2025-11-02 23:20:30,2025-12-06 02:37:22
-Darkochanter,Darkowar,Warrior,60,Ogre,alternate,member,401,1035,634,2025-11-02 23:20:30,2025-12-06 02:37:22
-Darkochanter,Darkocoth,Magician,1,Gnome,alternate,member,401,1035,634,2025-11-02 23:20:30,2025-12-06 02:37:22
-Darkochanter,Darkonites,Bard,65,Half-Elf,main,member,401,1035,634,2025-11-02 23:20:30,2025-12-06 02:37:22
+Darkochanter,Darkoranger,Ranger,1,Wood Elf,alternate,member,376,1035,659,2025-11-02 23:20:30,2025-12-06 02:37:22
+Darkochanter,Darkochanter,Enchanter,60,High Elf,main,member,376,1035,659,2025-11-02 23:20:30,2025-12-06 02:37:22
+Darkochanter,Darkowar,Warrior,60,Ogre,alternate,member,376,1035,659,2025-11-02 23:20:30,2025-12-06 02:37:22
+Darkochanter,Darkocoth,Magician,1,Gnome,alternate,member,376,1035,659,2025-11-02 23:20:30,2025-12-06 02:37:22
+Darkochanter,Darkonites,Bard,65,Half-Elf,main,member,376,1035,659,2025-11-02 23:20:30,2025-12-06 02:37:22
 Darkthoughts,Darkthoughts,Rogue,65,Dark Elf,main,member,38,1965,1927,2024-10-26 16:11:03,2024-10-28 21:17:03
 Darkthoughts,Pervasive,Enchanter,47,Dark Elf,alternate,member,38,1965,1927,2024-10-26 16:11:03,2024-10-28 21:17:03
 Darkthoughts,Narnia,Beastlord,59,Vah Shir,alternate,member,38,1965,1927,2024-10-26 16:11:03,2024-10-28 21:17:03
@@ -447,11 +447,11 @@ Libertas,Yzmir,Necromancer,14,Erudite,alternate,member,10,384,374,2025-12-30 00:
 Libertas,Weaklings,Beastlord,60,Iksar,main,member,10,384,374,2025-12-30 00:31:21,
 Linkseo,Linkseo,Paladin,60,Half-Elf,main,member,23,834,811,2025-03-23 18:13:44,
 Linkseo,Vivomind,Enchanter,60,Gnome,main,member,23,834,811,2025-03-23 18:13:44,
-Litt,Lileval,Necromancer,36,Gnome,alternate,member,130,1205,1075,2025-01-19 09:01:20,2025-02-17 03:25:43
-Litt,Mishakal,Cleric,10,High Elf,alternate,member,130,1205,1075,2025-01-19 09:01:20,2025-02-17 03:25:43
-Litt,DNair,Enchanter,32,Dark Elf,alternate,member,130,1205,1075,2025-01-19 09:01:20,2025-02-17 03:25:43
-Litt,Litt,Warrior,65,Ogre,main,member,130,1205,1075,2025-01-19 09:01:20,2025-02-17 03:25:43
-Litt,Brava,Bard,18,Vah Shir,alternate,member,130,1205,1075,2025-01-19 09:01:20,2025-02-17 03:25:43
+Litt,Lileval,Necromancer,36,Gnome,alternate,member,110,1205,1095,2025-01-19 09:01:20,2025-02-17 03:25:43
+Litt,Mishakal,Cleric,10,High Elf,alternate,member,110,1205,1095,2025-01-19 09:01:20,2025-02-17 03:25:43
+Litt,DNair,Enchanter,32,Dark Elf,alternate,member,110,1205,1095,2025-01-19 09:01:20,2025-02-17 03:25:43
+Litt,Litt,Warrior,65,Ogre,main,member,110,1205,1095,2025-01-19 09:01:20,2025-02-17 03:25:43
+Litt,Brava,Bard,18,Vah Shir,alternate,member,110,1205,1095,2025-01-19 09:01:20,2025-02-17 03:25:43
 Lizardential,Lizardential,Monk,60,Iksar,main,member,30,86,56,2025-09-19 02:12:09,2025-10-15 06:19:06
 Lizardential,Reformed,Wizard,57,Erudite,alternate,member,30,86,56,2025-09-19 02:12:09,2025-10-15 06:19:06
 Lluum,Lluum,Druid,55,Half-Elf,main,member,21,21,0,2025-12-13 20:12:18,2026-01-05 21:31:27
@@ -546,8 +546,8 @@ Nath,Mangione,Bard,60,Half-Elf,alternate,member,41,549,508,2024-10-28 15:14:10,2
 Nath,Xindi,Beastlord,60,Iksar,main,member,41,549,508,2024-10-28 15:14:10,2024-11-18 22:21:30
 Nath,Yazzo,Enchanter,53,High Elf,alternate,member,41,549,508,2024-10-28 15:14:10,2024-11-18 22:21:30
 Necrocon,Necrocon,Necromancer,60,Dark Elf,main,member,109,129,20,2025-12-01 02:28:47,2025-12-20 01:51:52
-Nethi,Ethiria,Rogue,65,Halfling,main,member,249,1008,759,2025-11-15 21:36:03,2025-11-25 00:36:08
-Nethi,Nethi,Druid,65,Halfling,main,member,249,1008,759,2025-11-15 21:36:03,2025-11-25 00:36:08
+Nethi,Ethiria,Rogue,65,Halfling,main,member,250,1009,759,2025-11-15 21:36:03,2025-11-25 00:36:08
+Nethi,Nethi,Druid,65,Halfling,main,member,250,1009,759,2025-11-15 21:36:03,2025-11-25 00:36:08
 Nightwish,Knightwish,Shadow Knight,36,Dark Elf,alternate,member,40,478,438,2025-10-02 23:44:19,
 Nightwish,Nightwish,Bard,60,High Elf,main,member,40,478,438,2025-10-02 23:44:19,
 Nightwish,Aaraden,Paladin,43,Human,alternate,member,40,478,438,2025-10-02 23:44:19,
@@ -641,9 +641,9 @@ Rumplewink,Eirik,Paladin,1,Dwarf,alternate,member,298,876,578,2024-10-25 23:36:0
 Rumplewink,Leger,Enchanter,31,High Elf,alternate,member,298,876,578,2024-10-25 23:36:06,2024-11-18 22:27:16
 Rumplewink,Malifide,Cleric,1,Dark Elf,alternate,member,298,876,578,2024-10-25 23:36:06,2024-11-18 22:27:16
 Rumplewink,Dhar,Beastlord,1,Ogre,alternate,member,298,876,578,2024-10-25 23:36:06,2024-11-18 22:27:16
-Saldien,Illuadin,Bard,46,Half-Elf,alternate,member,169,443,274,2025-10-12 13:31:14,2025-10-26 16:53:28
-Saldien,Saldien,Magician,65,Gnome,main,member,169,443,274,2025-10-12 13:31:14,2025-10-26 16:53:28
-Saldien,Kiladyen,Druid,65,Wood Elf,main,member,169,443,274,2025-10-12 13:31:14,2025-10-26 16:53:28
+Saldien,Illuadin,Bard,46,Half-Elf,alternate,member,151,443,292,2025-10-12 13:31:14,2025-10-26 16:53:28
+Saldien,Saldien,Magician,65,Gnome,main,member,151,443,292,2025-10-12 13:31:14,2025-10-26 16:53:28
+Saldien,Kiladyen,Druid,65,Wood Elf,main,member,151,443,292,2025-10-12 13:31:14,2025-10-26 16:53:28
 Scarloc,Scarloc,Ranger,60,Wood Elf,main,member,12,131,119,2025-12-10 23:16:46,2025-12-31 18:12:21
 Scarloc,Chungis,Beastlord,58,Barbarian,alternate,member,12,131,119,2025-12-10 23:16:46,2025-12-31 18:12:21
 Scarloc,Taeclis,Magician,53,High Elf,alternate,member,12,131,119,2025-12-10 23:16:46,2025-12-31 18:12:21
@@ -791,17 +791,17 @@ Tuscan,Tuskan,Bard,52,Half-Elf,alternate,member,155,336,181,2025-12-23 00:44:52,
 Tuscan,Appul,Beastlord,14,Vah Shir,alternate,member,155,336,181,2025-12-23 00:44:52,2026-01-05 19:00:47
 Tuscan,Tusken,Necromancer,22,Iksar,alternate,member,155,336,181,2025-12-23 00:44:52,2026-01-05 19:00:47
 Tuscan,Tuscan,Shadow Knight,60,Gnome,main,member,155,336,181,2025-12-23 00:44:52,2026-01-05 19:00:47
-Tuwva,Jeen,Shaman,1,Barbarian,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuwa,Warrior,43,Ogre,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Awut,Cleric,42,Dwarf,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuvv,Rogue,65,Halfling,main,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuww,Ranger,58,Halfling,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Duvos,Monk,55,Human,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuvwa,Necromancer,56,Gnome,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuwva,Beastlord,65,Ogre,main,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Duvv,Paladin,47,Dwarf,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuvva,Druid,60,Halfling,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
-Tuwva,Tuvvos,Magician,55,Gnome,alternate,member,276,1559,1283,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Jeen,Shaman,1,Barbarian,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuwa,Warrior,43,Ogre,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Awut,Cleric,42,Dwarf,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuvv,Rogue,65,Halfling,main,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuww,Ranger,58,Halfling,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Duvos,Monk,55,Human,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuvwa,Necromancer,56,Gnome,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuwva,Beastlord,65,Ogre,main,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Duvv,Paladin,47,Dwarf,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuvva,Druid,60,Halfling,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
+Tuwva,Tuvvos,Magician,55,Gnome,alternate,member,256,1559,1303,2024-10-25 23:49:08,2024-10-28 21:28:33
 Unconsentual,Unconsentual,Enchanter,60,Dark Elf,main,member,10,218,208,2026-02-19 00:33:34,2026-02-19 04:19:56
 Unconsentual,Nocthu,Rogue,60,Halfling,main,member,10,218,208,2026-02-19 00:33:34,2026-02-19 04:19:56
 Vaelaa,Vaelaa,Shadow Knight,53,Dark Elf,main,member,4,4,0,2026-05-23 00:47:58,

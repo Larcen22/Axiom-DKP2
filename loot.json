@@ -66332,6 +66332,38 @@
       "username_id": "5626495f-436a-437b-9853-24b473c89494",
       "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
       "item_dkp_value": 20
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "fbed4a6c-a513-40cd-8361-8e35d2ecafd7",
+      "character_name": "Darkonites",
+      "username_id": "5dd6add1-ddbd-4963-b5fa-734846a5eee9",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Elemental Silk Sleeve Pattern",
+      "character_id": "b13cac2b-d751-44d6-9470-202e55211da1",
+      "character_name": "Saldien",
+      "username_id": "ef9b2d9f-c471-4f72-84a0-23d8cf17361a",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 18
+    },
+    {
+      "item": "Elemental Bracer Mold",
+      "character_id": "ebcfbf3f-9a75-468a-856b-3c96989085da",
+      "character_name": "Litt",
+      "username_id": "be64d056-3fa1-41a5-a319-a8ed8f6fb40d",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Elemental Leather Wrist Pattern",
+      "character_id": "ad5bfdf3-14bc-4745-9cd8-858a128aa44c",
+      "character_name": "Tuwva",
+      "username_id": "00d1d21a-0016-48da-83b5-5d8f991e3c12",
+      "raid_id": "ccdae302-a1c2-461d-992b-97e9ea6cce41",
+      "item_dkp_value": 20
     }
   ]
 }
