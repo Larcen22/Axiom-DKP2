@@ -66428,6 +66428,22 @@
       "username_id": "97e94b29-f19c-43a9-a0a1-97594b628ad4",
       "raid_id": "eeece941-0eac-449c-b8c8-149cf4883a20",
       "item_dkp_value": 3
+    },
+    {
+      "item": "Sable Shoes of Flame",
+      "character_id": "a95b58f8-5ce8-41c5-b100-cb288ebf3a5b",
+      "character_name": "Xikikaz",
+      "username_id": "34525db3-d480-4e5e-80f2-b685f43598cf",
+      "raid_id": "eeece941-0eac-449c-b8c8-149cf4883a20",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Bracer of Flickering Flames",
+      "character_id": "a8fe6e83-cbfa-459f-bbc9-2c3cb9e9eb20",
+      "character_name": "Brunda",
+      "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
+      "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
+      "item_dkp_value": 6
     }
   ]
 }
