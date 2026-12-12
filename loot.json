@@ -66444,6 +66444,38 @@
       "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
       "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
       "item_dkp_value": 6
+    },
+    {
+      "item": "Essence of Fire",
+      "character_id": "9f92115a-6ee1-45dc-906e-200992061de5",
+      "character_name": "Thiccsar",
+      "username_id": "f82efcb6-e245-4438-b7a9-e74bbdac3890",
+      "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Earring of Eternal Flame",
+      "character_id": "262a1c2b-93ab-4457-aa82-a5e0f77310cb",
+      "character_name": "Sylex",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
+      "item_dkp_value": 12
+    },
+    {
+      "item": "Elemental Silk Pant Pattern",
+      "character_id": "09a5828b-8a4d-4304-ac08-04853ea3a0da",
+      "character_name": "Sever",
+      "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
+      "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
+      "item_dkp_value": 40
+    },
+    {
+      "item": "Earring of Eternal Flame",
+      "character_id": "abaf418e-4557-44ec-a493-d41f40c66178",
+      "character_name": "Mofa",
+      "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
+      "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
+      "item_dkp_value": 10
     }
   ]
 }
