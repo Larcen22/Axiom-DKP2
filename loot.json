@@ -66420,6 +66420,14 @@
       "username_id": "ef9b2d9f-c471-4f72-84a0-23d8cf17361a",
       "raid_id": "e3fcddf1-9017-4da5-a556-f2fee12981b1",
       "item_dkp_value": 19
+    },
+    {
+      "item": "Blaring Horn of Fire",
+      "character_id": "fddeb30a-212a-459a-989b-d98c89b540e5",
+      "character_name": "Adrab",
+      "username_id": "97e94b29-f19c-43a9-a0a1-97594b628ad4",
+      "raid_id": "eeece941-0eac-449c-b8c8-149cf4883a20",
+      "item_dkp_value": 3
     }
   ]
 }
