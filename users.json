@@ -4447,7 +4447,7 @@
           "class": "Paladin",
           "character_id": "70466fda-000e-41ac-b75e-2ba7e80ee270",
           "role": "main",
-          "level": 60,
+          "level": 65,
           "race": "Half-Elf"
         },
         {
@@ -4455,7 +4455,7 @@
           "class": "Enchanter",
           "character_id": "de21d848-3fee-429b-8077-efb5c0cbcb2a",
           "role": "main",
-          "level": 60,
+          "level": 65,
           "race": "Gnome"
         }
       ],
