@@ -66476,6 +66476,22 @@
       "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
       "raid_id": "a66ffa3c-367b-4ef7-8473-94b382574eec",
       "item_dkp_value": 10
+    },
+    {
+      "item": "Elemental Leather Sleeve Pattern",
+      "character_id": "ad5bfdf3-14bc-4745-9cd8-858a128aa44c",
+      "character_name": "Tuwva",
+      "username_id": "00d1d21a-0016-48da-83b5-5d8f991e3c12",
+      "raid_id": "f169f24f-ac3e-4e8c-a0c1-12bb7d16874a",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Elemental Leather Sleeve Pattern",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "f169f24f-ac3e-4e8c-a0c1-12bb7d16874a",
+      "item_dkp_value": 20
     }
   ]
 }
