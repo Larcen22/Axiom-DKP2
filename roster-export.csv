@@ -103,9 +103,9 @@ Blewy,Blewy,Cleric,60,Dwarf,main,member,6,6,0,2026-03-14 00:38:40,2026-04-11 21:
 Bliccsar,Bliccsar,Shaman,55,Iksar,main,member,59,68,9,2025-01-01 23:54:32,2025-01-02 18:57:54
 Bliccsar,Stankus,Shadow Knight,45,Ogre,alternate,member,59,68,9,2025-01-01 23:54:32,2025-01-02 18:57:54
 Bongjovi,Bongjovi,Bard,52,Wood Elf,main,inactive,4,5,1,2025-06-14 01:03:41,
-Boonie,Wildwind,Ranger,65,Human,main,member,62,410,348,2026-04-28 01:46:59,2026-05-31 21:53:21
-Boonie,Boonie,Monk,65,Human,main,member,62,410,348,2026-04-28 01:46:59,2026-05-31 21:53:21
-Boonie,Thellion,Paladin,1,Human,alternate,member,62,410,348,2026-04-28 01:46:59,2026-05-31 21:53:21
+Boonie,Wildwind,Ranger,65,Human,main,member,42,410,368,2026-04-28 01:46:59,2026-05-31 21:53:21
+Boonie,Boonie,Monk,65,Human,main,member,42,410,368,2026-04-28 01:46:59,2026-05-31 21:53:21
+Boonie,Thellion,Paladin,1,Human,alternate,member,42,410,368,2026-04-28 01:46:59,2026-05-31 21:53:21
 Bowdown,Booduh,Monk,60,Iksar,alternate,officer,136,1593,1457,2024-10-25 23:14:52,
 Bowdown,Bowo,Rogue,60,Dwarf,alternate,officer,136,1593,1457,2024-10-25 23:14:52,
 Bowdown,Bowsir,Magician,55,Gnome,alternate,officer,136,1593,1457,2024-10-25 23:14:52,
@@ -196,13 +196,13 @@ Darkochanter,Darkochanter,Enchanter,60,High Elf,main,member,382,1041,659,2025-11
 Darkochanter,Darkowar,Warrior,60,Ogre,alternate,member,382,1041,659,2025-11-02 23:20:30,2025-12-06 02:37:22
 Darkochanter,Darkocoth,Magician,1,Gnome,alternate,member,382,1041,659,2025-11-02 23:20:30,2025-12-06 02:37:22
 Darkochanter,Darkonites,Bard,65,Half-Elf,main,member,382,1041,659,2025-11-02 23:20:30,2025-12-06 02:37:22
-Darkthoughts,Darkthoughts,Rogue,65,Dark Elf,main,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Pervasive,Enchanter,47,Dark Elf,alternate,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Narnia,Beastlord,59,Vah Shir,alternate,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Dragonstail,Monk,56,Iksar,alternate,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Fastsole,Druid,65,Wood Elf,main,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Soulsipper,Necromancer,55,Iksar,alternate,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
-Darkthoughts,Curare,Cleric,65,Dark Elf,alternate,member,39,1971,1932,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Darkthoughts,Rogue,65,Dark Elf,main,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Pervasive,Enchanter,47,Dark Elf,alternate,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Narnia,Beastlord,59,Vah Shir,alternate,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Dragonstail,Monk,56,Iksar,alternate,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Fastsole,Druid,65,Wood Elf,main,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Soulsipper,Necromancer,55,Iksar,alternate,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
+Darkthoughts,Curare,Cleric,65,Dark Elf,alternate,member,23,1971,1948,2024-10-26 16:11:03,2024-10-28 21:17:03
 Darqwyng,Darqwyng,Cleric,56,Dwarf,main,applicant,0,0,0,2026-02-09 01:51:39,
 Dedzi,Dedzi,Shaman,55,Iksar,main,member,33,35,2,2025-10-14 00:20:39,
 Demas,Dalura,Wizard,44,Erudite,alternate,inactive,169,227,58,2024-10-26 19:18:41,
@@ -253,11 +253,11 @@ Fettywap,Teabag,Enchanter,51,Gnome,alternate,member,78,243,165,2025-06-11 11:40:
 Fettywap,Uzii,Rogue,60,Gnome,alternate,member,78,243,165,2025-06-11 11:40:36,2025-10-02 03:32:45
 Fettywap,Bugs,Cleric,51,Gnome,alternate,member,78,243,165,2025-06-11 11:40:36,2025-10-02 03:32:45
 Fettywap,Largefarva,Shaman,60,Troll,alternate,member,78,243,165,2025-06-11 11:40:36,2025-10-02 03:32:45
-Feyah,Tragedy,Necromancer,16,Dark Elf,alternate,member,366,669,303,2026-02-11 03:27:51,2026-03-11 23:53:33
-Feyah,Siofre,Beastlord,16,Barbarian,alternate,member,366,669,303,2026-02-11 03:27:51,2026-03-11 23:53:33
-Feyah,Yulegia,Cleric,21,Dark Elf,alternate,member,366,669,303,2026-02-11 03:27:51,2026-03-11 23:53:33
-Feyah,Feyah,Druid,65,Wood Elf,main,member,366,669,303,2026-02-11 03:27:51,2026-03-11 23:53:33
-Feyah,Carale,Bard,29,Wood Elf,alternate,member,366,669,303,2026-02-11 03:27:51,2026-03-11 23:53:33
+Feyah,Tragedy,Necromancer,16,Dark Elf,alternate,member,351,669,318,2026-02-11 03:27:51,2026-03-11 23:53:33
+Feyah,Siofre,Beastlord,16,Barbarian,alternate,member,351,669,318,2026-02-11 03:27:51,2026-03-11 23:53:33
+Feyah,Yulegia,Cleric,21,Dark Elf,alternate,member,351,669,318,2026-02-11 03:27:51,2026-03-11 23:53:33
+Feyah,Feyah,Druid,65,Wood Elf,main,member,351,669,318,2026-02-11 03:27:51,2026-03-11 23:53:33
+Feyah,Carale,Bard,29,Wood Elf,alternate,member,351,669,318,2026-02-11 03:27:51,2026-03-11 23:53:33
 Fharskei,Fharskei,Wizard,60,Dark Elf,main,member,26,275,249,2026-01-26 15:22:31,2026-02-25 03:58:39
 Firstname,Arrowheart,Ranger,65,Wood Elf,main,member,124,571,447,2026-01-11 20:32:29,2026-02-01 04:01:23
 Firstname,Firstname,Magician,60,Human,alternate,member,124,571,447,2026-01-11 20:32:29,2026-02-01 04:01:23
@@ -498,11 +498,11 @@ Mephestus,Treack,Druid,46,Wood Elf,alternate,member,54,723,669,2025-02-19 04:56:
 Mephestus,vampre,Necromancer,13,Dark Elf,alternate,member,54,723,669,2025-02-19 04:56:40,2025-04-03 07:15:36
 Messimer,Pewster,Ranger,65,Halfling,main,member,111,492,381,2024-12-22 03:21:09,
 Messimer,Messimer,Enchanter,60,High Elf,main,member,111,492,381,2024-12-22 03:21:09,
-Microizra,Neku,Shadow Knight,16,Troll,alternate,officer,123,1802,1679,2024-10-26 00:50:50,
-Microizra,Microizra,Cleric,65,Halfling,main,officer,123,1802,1679,2024-10-26 00:50:50,
-Microizra,Dric,Beastlord,20,Troll,alternate,officer,123,1802,1679,2024-10-26 00:50:50,
-Microizra,Pinkpantheress,Druid,1,Wood Elf,alternate,officer,123,1802,1679,2024-10-26 00:50:50,
-Microizra,Neki,Ranger,65,Wood Elf,main,officer,123,1802,1679,2024-10-26 00:50:50,
+Microizra,Neku,Shadow Knight,16,Troll,alternate,officer,98,1802,1704,2024-10-26 00:50:50,
+Microizra,Microizra,Cleric,65,Halfling,main,officer,98,1802,1704,2024-10-26 00:50:50,
+Microizra,Dric,Beastlord,20,Troll,alternate,officer,98,1802,1704,2024-10-26 00:50:50,
+Microizra,Pinkpantheress,Druid,1,Wood Elf,alternate,officer,98,1802,1704,2024-10-26 00:50:50,
+Microizra,Neki,Ranger,65,Wood Elf,main,officer,98,1802,1704,2024-10-26 00:50:50,
 Middleagedman,Tartugar,Beastlord,52,Ogre,alternate,applicant,31,35,4,2026-03-03 18:13:24,
 Middleagedman,Middleagedman,Magician,60,Gnome,main,applicant,31,35,4,2026-03-03 18:13:24,
 Mipsy,Mipsy,Magician,65,Gnome,main,member,175,203,28,2026-08-10 20:00:30,2026-08-31 12:00:57
@@ -621,8 +621,8 @@ Rhettsu,Rhettsu,Monk,60,Iksar,main,member,33,117,84,2026-07-19 19:44:45,2026-08-
 Rhizzle,Rhizzle,Cleric,57,Gnome,main,former,0,1,1,,
 Rookrue,Rookrue,Magician,11,Gnome,main,member,0,0,0,2026-05-24 22:10:00,2026-05-31 00:07:44
 Rootwind,Rootwind,Ranger,60,Half-Elf,main,member,38,135,97,2025-09-10 00:00:36,2025-10-02 03:25:53
-Rotsouls,Moroder,Bard,65,Half-Elf,main,member,193,381,188,2026-03-22 16:14:59,2026-05-07 00:12:20
-Rotsouls,Rotsouls,Necromancer,65,Iksar,main,member,193,381,188,2026-03-22 16:14:59,2026-05-07 00:12:20
+Rotsouls,Moroder,Bard,65,Half-Elf,main,member,188,381,193,2026-03-22 16:14:59,2026-05-07 00:12:20
+Rotsouls,Rotsouls,Necromancer,65,Iksar,main,member,188,381,193,2026-03-22 16:14:59,2026-05-07 00:12:20
 Rottonscale,Rottonscale,Necromancer,60,Iksar,main,member,79,114,35,2025-09-23 13:27:07,2025-10-02 03:27:30
 Rounds,Rounds,Bard,60,Half-Elf,main,member,86,86,0,2024-10-26 15:08:21,2024-10-28 21:25:34
 Rumford,Rumford,Ranger,60,Halfling,main,former,0,59,59,,
@@ -689,9 +689,9 @@ Slinkystrings,Slinkystrings,Bard,52,Half-Elf,main,applicant,0,0,0,2026-02-17 04:
 Slor,Slor,Beastlord,63,Ogre,main,member,69,69,0,2026-10-15 01:49:03,2026-11-21 12:00:37
 Slor,Smarm,Enchanter,63,Erudite,alternate,member,69,69,0,2026-10-15 01:49:03,2026-11-21 12:00:37
 Slor,boople,Ranger,65,Halfling,main,member,69,69,0,2026-10-15 01:49:03,2026-11-21 12:00:37
-Slowurrole,Slowurrole,Shaman,65,Iksar,alternate,member,120,672,552,2026-02-18 01:48:05,2026-02-19 04:21:08
-Slowurrole,Killman,Shadow Knight,65,Iksar,main,member,120,672,552,2026-02-18 01:48:05,2026-02-19 04:21:08
-Slowurrole,elementaal,Magician,65,Gnome,main,member,120,672,552,2026-02-18 01:48:05,2026-02-19 04:21:08
+Slowurrole,Slowurrole,Shaman,65,Iksar,alternate,member,110,672,562,2026-02-18 01:48:05,2026-02-19 04:21:08
+Slowurrole,Killman,Shadow Knight,65,Iksar,main,member,110,672,562,2026-02-18 01:48:05,2026-02-19 04:21:08
+Slowurrole,elementaal,Magician,65,Gnome,main,member,110,672,562,2026-02-18 01:48:05,2026-02-19 04:21:08
 Sneaksup,Sneaksup,Rogue,60,Gnome,main,former,0,90,90,,
 Sneaksup,Izekiel,Magician,54,Gnome,alternate,former,0,90,90,,
 Snickkers,Biggeh,Shaman,27,Ogre,alternate,former,0,26,26,,2025-01-06 16:07:21

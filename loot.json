@@ -66492,6 +66492,54 @@
       "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
       "raid_id": "f169f24f-ac3e-4e8c-a0c1-12bb7d16874a",
       "item_dkp_value": 20
+    },
+    {
+      "item": "Elemental Leather Sleeve Pattern",
+      "character_id": "f66e3fdc-c068-4daa-89ee-d02a6e99d369",
+      "character_name": "Feyah",
+      "username_id": "735a62db-ec4b-4d9a-8579-08f752c8730b",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Leather Sleeve Pattern",
+      "character_id": "9fcdcdd8-ddf1-4219-b7a3-2773dd375086",
+      "character_name": "Fastsole",
+      "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 16
+    },
+    {
+      "item": "Lute of the Flowing Waters",
+      "character_id": "e8d8ea6c-fe37-47c9-b428-830ad7246e01",
+      "character_name": "Rotsouls",
+      "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Ornate Abalone Recurve Bow",
+      "character_id": "a53740b9-5310-4c76-bc27-533d03beb7c4",
+      "character_name": "Neki",
+      "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Elemental Chain Bracelet Pattern",
+      "character_id": "2df60613-0ac5-498e-88cf-990b6c72c119",
+      "character_name": "Wildwind",
+      "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Gem Encrusted Axe",
+      "character_id": "61363371-0d3a-44f9-87e4-a2e2574155ce",
+      "character_name": "Killman",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
+      "item_dkp_value": 10
     }
   ]
 }
