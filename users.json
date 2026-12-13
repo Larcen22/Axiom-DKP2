@@ -3529,6 +3529,14 @@
           "role": "main",
           "level": 60,
           "race": "Iksar"
+        },
+        {
+          "name": "Seneldar",
+          "class": "Cleric",
+          "race": "High Elf",
+          "level": 62,
+          "character_id": "7878a449-654e-4b9f-93c6-fcd007cf2505",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-03-21 18:53:28",
