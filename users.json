@@ -2321,6 +2321,14 @@
           "role": "main",
           "level": 65,
           "race": "Iksar"
+        },
+        {
+          "name": "Brorez",
+          "class": "Cleric",
+          "race": "Gnome",
+          "level": 62,
+          "character_id": "be44c7e4-752b-4dcb-8460-8fa8db6bb598",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-03-22 16:14:59",
