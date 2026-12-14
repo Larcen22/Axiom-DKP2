@@ -66540,6 +66540,14 @@
       "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
       "raid_id": "2cd9a14b-044e-4884-8f72-feaa1b61a209",
       "item_dkp_value": 10
+    },
+    {
+      "item": "Scimitar of Shissar Slaying",
+      "character_id": "c349e9bb-ef2f-4620-83ee-638d49bf7306",
+      "character_name": "Condiar",
+      "username_id": "5478297b-aad6-450b-a252-965d124b6091",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
     }
   ]
 }
