@@ -66580,6 +66580,54 @@
       "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
       "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
       "item_dkp_value": 11
+    },
+    {
+      "item": "Cloak of Icy Shadows",
+      "character_id": "ba68161b-afde-4419-9582-604b0a9e5a78",
+      "character_name": "Gnomocidal",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Living Symbol",
+      "character_id": "bb9ff6cf-63f1-4722-88dd-b2f1c076c588",
+      "character_name": "elementaal",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Bracer of the Silent Star",
+      "character_id": "5df30db7-167f-421e-bd09-9b1e7e63a040",
+      "character_name": "Newbian",
+      "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Bracer of the Silent Star",
+      "character_id": "9e1348f5-abb1-48ad-b705-8b6db7d1ae66",
+      "character_name": "Kelisti",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Shade Stone Amulet",
+      "character_id": "5df30db7-167f-421e-bd09-9b1e7e63a040",
+      "character_name": "Newbian",
+      "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Earring of Vigor",
+      "character_id": "77815c84-4c65-41ff-be93-38c8156d4ba0",
+      "character_name": "Maura",
+      "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 1
     }
   ]
 }
