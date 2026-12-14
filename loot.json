@@ -66548,6 +66548,38 @@
       "username_id": "5478297b-aad6-450b-a252-965d124b6091",
       "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Gorget of Superiority",
+      "character_id": "ba68161b-afde-4419-9582-604b0a9e5a78",
+      "character_name": "Gnomocidal",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Shaded Amice",
+      "character_id": "c4874627-5405-42e0-9c7a-323d7d286516",
+      "character_name": "Inapp",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Steel Skin Armplates",
+      "character_id": "d808f36b-cab7-4428-9bae-d186e0d9a58c",
+      "character_name": "Amue",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Ring of Rage",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "item_dkp_value": 11
     }
   ]
 }
