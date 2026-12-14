@@ -66660,6 +66660,54 @@
       "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
       "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
       "item_dkp_value": 16
+    },
+    {
+      "item": "Ring of Immobilization",
+      "character_id": "18bf01c7-7722-4533-a91f-8813c0504f9e",
+      "character_name": "Bailler",
+      "username_id": "97e94b29-f19c-43a9-a0a1-97594b628ad4",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Staff of Lost Rituals",
+      "character_id": "9e1348f5-abb1-48ad-b705-8b6db7d1ae66",
+      "character_name": "Kelisti",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Helmet of Shadow",
+      "character_id": "272b8c04-98d7-435f-966b-12d1908bac38",
+      "character_name": "Thecheat",
+      "username_id": "14b652d5-be05-4444-862d-e037d6ac0aa7",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Cord of Insight",
+      "character_id": "9e1348f5-abb1-48ad-b705-8b6db7d1ae66",
+      "character_name": "Kelisti",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "6bd4f2ba-aebe-446f-b402-8c05f65f2b9b",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Breastplate of Speed",
+      "character_id": "a6a5867f-787c-4ec5-a34a-4a2993161c17",
+      "character_name": "Ahliu",
+      "username_id": "55739b7b-e01c-438b-ba85-2199144dbd1d",
+      "raid_id": "6bd4f2ba-aebe-446f-b402-8c05f65f2b9b",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Mask of Resiliance",
+      "character_id": "2df60613-0ac5-498e-88cf-990b6c72c119",
+      "character_name": "Wildwind",
+      "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
+      "raid_id": "6bd4f2ba-aebe-446f-b402-8c05f65f2b9b",
+      "item_dkp_value": 8
     }
   ]
 }
