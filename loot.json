@@ -66836,6 +66836,54 @@
       "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
       "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Cloak of Glowing Embers",
+      "character_id": "262a1c2b-93ab-4457-aa82-a5e0f77310cb",
+      "character_name": "Sylex",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 7
+    },
+    {
+      "item": "Gloves of Dark Summoning",
+      "character_id": "bb9ff6cf-63f1-4722-88dd-b2f1c076c588",
+      "character_name": "elementaal",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 10
+    },
+    {
+      "item": "Cloak of Frozen Flames",
+      "character_id": "9e1348f5-abb1-48ad-b705-8b6db7d1ae66",
+      "character_name": "Kelisti",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 6
+    },
+    {
+      "item": "Nightcaller Leggings",
+      "character_id": "18bf01c7-7722-4533-a91f-8813c0504f9e",
+      "character_name": "Bailler",
+      "username_id": "97e94b29-f19c-43a9-a0a1-97594b628ad4",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Shield of Energy",
+      "character_id": "5df30db7-167f-421e-bd09-9b1e7e63a040",
+      "character_name": "Newbian",
+      "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Ring of Resistance",
+      "character_id": "61363371-0d3a-44f9-87e4-a2e2574155ce",
+      "character_name": "Killman",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "item_dkp_value": 10
     }
   ]
 }
