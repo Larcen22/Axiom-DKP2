@@ -310072,6 +310072,46 @@
       "raid_dkp_value": 4,
       "attendees": [],
       "unclaimed": []
+    },
+    {
+      "raid_name": "Sunday Funday VT + Mini on time",
+      "date": "2026-12-13",
+      "raid_id": "77109a1c-93c1-4440-b458-326606b63b58",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581849687835676673",
+      "summary_message_id": "1581849700166930539"
+    },
+    {
+      "raid_name": "Sunday Funday VT + Mini 1",
+      "date": "2026-12-13",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581849715404832788",
+      "summary_message_id": "1581849728033755177"
+    },
+    {
+      "raid_name": "Sunday Funday VT + Mini 2",
+      "date": "2026-12-13",
+      "raid_id": "6bd4f2ba-aebe-446f-b402-8c05f65f2b9b",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581849757490610207",
+      "summary_message_id": "1581849771428028509"
+    },
+    {
+      "raid_name": "Sunday Funday VT + Mini 3",
+      "date": "2026-12-13",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581849785693118514",
+      "summary_message_id": "1581849799269945427"
     }
   ]
 }
