@@ -66756,6 +66756,62 @@
       "username_id": "5478297b-aad6-450b-a252-965d124b6091",
       "raid_id": "6bd4f2ba-aebe-446f-b402-8c05f65f2b9b",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Crimson Runed Mask",
+      "character_id": "04fa147b-3d84-409c-9339-c2d6922a3e29",
+      "character_name": "Fushigi",
+      "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 30
+    },
+    {
+      "item": "Robe of Secrets",
+      "character_id": "bb9ff6cf-63f1-4722-88dd-b2f1c076c588",
+      "character_name": "elementaal",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Soul Essence of Aten Ha Ra",
+      "character_id": "ad5bfdf3-14bc-4745-9cd8-858a128aa44c",
+      "character_name": "Tuwva",
+      "username_id": "00d1d21a-0016-48da-83b5-5d8f991e3c12",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 70
+    },
+    {
+      "item": "Mail of Judgement",
+      "character_id": "98a6fbf0-01da-4274-b6e0-e13413acedbb",
+      "character_name": "Stardrakin",
+      "username_id": "5c81c114-9af9-4fdf-abb6-e41e7d75306e",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 16
+    },
+    {
+      "item": "Cloak of the Black Wind",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Wand of Everlasting Water",
+      "character_id": "eb4cd6d6-f1b8-431b-b874-830cb172aa2b",
+      "character_name": "Susu",
+      "username_id": "9d5992e1-86ca-4cdd-bb60-d964f227edb1",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Wand of Everlasting Water",
+      "character_id": "a6a5867f-787c-4ec5-a34a-4a2993161c17",
+      "character_name": "Ahliu",
+      "username_id": "55739b7b-e01c-438b-ba85-2199144dbd1d",
+      "raid_id": "8558fb3d-e268-48c7-9e7b-2c6d2520ecee",
+      "item_dkp_value": 1
     }
   ]
 }

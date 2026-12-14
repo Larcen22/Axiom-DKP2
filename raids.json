@@ -310448,6 +310448,16 @@
       "unclaimed": [],
       "channel_id": "1581849785693118514",
       "summary_message_id": "1581849799269945427"
+    },
+    {
+      "raid_name": "Sunday Funday VT Overtime",
+      "date": "2026-12-13",
+      "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1581898556716093441",
+      "summary_message_id": "1581898567969280021"
     }
   ]
 }
