@@ -66628,6 +66628,38 @@
       "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
       "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Staff of Assault",
+      "character_id": "0d9ba5e3-8e76-4c76-b3e3-387aadc2cd89",
+      "character_name": "Brochure",
+      "username_id": "fe027d6b-6ed9-4d3d-ab8a-e55b28734a13",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Bone Earring of Evasion",
+      "character_id": "ba68161b-afde-4419-9582-604b0a9e5a78",
+      "character_name": "Gnomocidal",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 2
+    },
+    {
+      "item": "Eye of Darkness",
+      "character_id": "d808f36b-cab7-4428-9bae-d186e0d9a58c",
+      "character_name": "Amue",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Earring of Battle",
+      "character_id": "2df60613-0ac5-498e-88cf-990b6c72c119",
+      "character_name": "Wildwind",
+      "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
+      "raid_id": "19e0208b-9081-420f-9958-3747f7fbad10",
+      "item_dkp_value": 16
     }
   ]
 }
