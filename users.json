@@ -3249,6 +3249,14 @@
           "level": 58,
           "character_id": "30b133d8-1379-4702-8cc1-d51535b7de28",
           "role": "alternate"
+        },
+        {
+          "name": "Blackrook",
+          "class": "Paladin",
+          "race": "Human",
+          "level": 53,
+          "character_id": "60d82263-ce9e-49db-8c35-dd82a46ea3ed",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-06-11 16:37:12",
