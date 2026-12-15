@@ -11516,7 +11516,7 @@
       "username": "Vaelgrim",
       "username_discord": "1204939867642007592",
       "username_id": "1c5294db-7007-4589-9160-2afc6ca859e2",
-      "rank": "applicant",
+      "rank": "member",
       "available_dkp": 1,
       "dkp_spent": 0,
       "characters": [
@@ -11530,7 +11530,7 @@
         }
       ],
       "ApplicationDate": "2026-11-24 21:35:11",
-      "MembershipDate": "",
+      "MembershipDate": "2026-12-15 12:00:26",
       "dkp_earned": 1
     }
   ]
