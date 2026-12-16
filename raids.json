@@ -310546,6 +310546,36 @@
       "unclaimed": [],
       "channel_id": "1581898556716093441",
       "summary_message_id": "1581898567969280021"
+    },
+    {
+      "raid_name": "Rathe Council Joint on time",
+      "date": "2026-12-15",
+      "raid_id": "2ea2f548-0e07-445f-a54b-256a47479255",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582554120387039244",
+      "summary_message_id": "1582554133381124178"
+    },
+    {
+      "raid_name": "Rathe Council Joint 1",
+      "date": "2026-12-15",
+      "raid_id": "e7697526-6e04-41ac-86a9-4e1ffbd440be",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582554149084725369",
+      "summary_message_id": "1582554163953274921"
+    },
+    {
+      "raid_name": "Rathe Council Joint 2",
+      "date": "2026-12-15",
+      "raid_id": "2b72fca2-4234-45f3-8cc3-6a0016b24ebc",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582554181582192762",
+      "summary_message_id": "1582554195083403361"
     }
   ]
 }
