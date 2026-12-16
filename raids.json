@@ -311186,6 +311186,16 @@
       "unclaimed": [],
       "channel_id": "1582555002352697487",
       "summary_message_id": "1582555015032209499"
+    },
+    {
+      "raid_name": "rathe council joint OT",
+      "date": "2026-12-15",
+      "raid_id": "8c62bdf2-c2a6-4f6a-be64-bb350f212093",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582614587335774258",
+      "summary_message_id": "1582614598551343271"
     }
   ]
 }
