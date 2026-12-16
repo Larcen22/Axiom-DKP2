@@ -66900,6 +66900,14 @@
       "username_id": "48e73c17-44ef-43ab-8377-0d913761c089",
       "raid_id": "f94eda42-dedf-4ced-adc8-e017ca3da091",
       "item_dkp_value": 25
+    },
+    {
+      "item": "Leaf-twined Guards",
+      "character_id": "98a6fbf0-01da-4274-b6e0-e13413acedbb",
+      "character_name": "Stardrakin",
+      "username_id": "5c81c114-9af9-4fdf-abb6-e41e7d75306e",
+      "raid_id": "8c62bdf2-c2a6-4f6a-be64-bb350f212093",
+      "item_dkp_value": 23
     }
   ]
 }
