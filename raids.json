@@ -310552,8 +310552,85 @@
       "date": "2026-12-15",
       "raid_id": "2ea2f548-0e07-445f-a54b-256a47479255",
       "raid_dkp_value": 1,
-      "attendees": [],
-      "unclaimed": [],
+      "attendees": [
+        {
+          "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+          "character_name": "Tayuya"
+        },
+        {
+          "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
+          "character_name": "Fushigi"
+        },
+        {
+          "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
+          "character_name": "Mofa"
+        },
+        {
+          "username_id": "14b652d5-be05-4444-862d-e037d6ac0aa7",
+          "character_name": "Tildaria"
+        },
+        {
+          "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+          "character_name": "Killman"
+        },
+        {
+          "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
+          "character_name": "Cusswords"
+        },
+        {
+          "username_id": "48e73c17-44ef-43ab-8377-0d913761c089",
+          "character_name": "Pmup"
+        },
+        {
+          "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
+          "character_name": "Wildwind"
+        },
+        {
+          "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+          "character_name": "Ayyini"
+        },
+        {
+          "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+          "character_name": "Tigg"
+        },
+        {
+          "username_id": "5478297b-aad6-450b-a252-965d124b6091",
+          "character_name": "Condiar"
+        },
+        {
+          "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
+          "character_name": "Brunda"
+        },
+        {
+          "username_id": "a4fea942-8048-4428-8c31-2d659ba9de5c",
+          "character_name": "Arshis"
+        },
+        {
+          "username_id": "5c81c114-9af9-4fdf-abb6-e41e7d75306e",
+          "character_name": "Stardrakin"
+        },
+        {
+          "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+          "character_name": "Jhena"
+        },
+        {
+          "username_id": "5dd6add1-ddbd-4963-b5fa-734846a5eee9",
+          "character_name": "Darkonites"
+        },
+        {
+          "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+          "character_name": "Redonkulous"
+        },
+        {
+          "username_id": "5626495f-436a-437b-9853-24b473c89494",
+          "character_name": "Rawket"
+        }
+      ],
+      "unclaimed": [
+        "Sarynade",
+        "Anovai",
+        "Hardstop"
+      ],
       "channel_id": "1582554120387039244",
       "summary_message_id": "1582554133381124178"
     },
@@ -310576,6 +310653,26 @@
       "unclaimed": [],
       "channel_id": "1582554181582192762",
       "summary_message_id": "1582554195083403361"
+    },
+    {
+      "raid_name": "Rathe Council Joint 3",
+      "date": "2026-12-15",
+      "raid_id": "32f8c7b2-bc25-4d79-983b-259b4ffd8b9f",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582554210468368424",
+      "summary_message_id": "1582554246367158373"
+    },
+    {
+      "raid_name": "Rathe Council Joint Pre",
+      "date": "2026-12-15",
+      "raid_id": "f94eda42-dedf-4ced-adc8-e017ca3da091",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1582555002352697487",
+      "summary_message_id": "1582555015032209499"
     }
   ]
 }
