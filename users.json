@@ -11527,6 +11527,14 @@
           "level": 61,
           "character_id": "2e707280-025c-40d2-b047-186ec68e69ef",
           "role": "main"
+        },
+        {
+          "name": "Felinya",
+          "class": "Enchanter",
+          "race": "High Elf",
+          "level": 10,
+          "character_id": "588171da-b052-4f18-93fd-34cccf472ec0",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-11-24 21:35:11",
