@@ -66884,6 +66884,14 @@
       "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
       "raid_id": "2ae619cc-ecfd-4d53-914d-0026d16bc706",
       "item_dkp_value": 10
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "ebcfbf3f-9a75-468a-856b-3c96989085da",
+      "character_name": "Litt",
+      "username_id": "be64d056-3fa1-41a5-a319-a8ed8f6fb40d",
+      "raid_id": "f94eda42-dedf-4ced-adc8-e017ca3da091",
+      "item_dkp_value": 25
     }
   ]
 }
