@@ -311749,6 +311749,36 @@
       "unclaimed": [],
       "channel_id": "1582628000023838831",
       "summary_message_id": "1582628011126292491"
+    },
+    {
+      "raid_name": "Air Fire on time",
+      "date": "2026-12-17",
+      "raid_id": "716a7496-7ef1-43cf-8619-7f2897fd894e",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583289953104953385",
+      "summary_message_id": "1583289965201195190"
+    },
+    {
+      "raid_name": "Air Fire 1",
+      "date": "2026-12-17",
+      "raid_id": "421613ae-ba80-42a8-8bd1-2c416f8d4250",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583289995727216742",
+      "summary_message_id": "1583290010705199126"
+    },
+    {
+      "raid_name": "Air Fire 2",
+      "date": "2026-12-17",
+      "raid_id": "1fabd17a-5429-4afc-a03f-b853fc211c46",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583290027536945222",
+      "summary_message_id": "1583290041319432283"
     }
   ]
 }
