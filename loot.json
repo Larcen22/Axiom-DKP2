@@ -66924,6 +66924,14 @@
       "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
       "raid_id": "1fabd17a-5429-4afc-a03f-b853fc211c46",
       "item_dkp_value": 4
+    },
+    {
+      "item": "Lava Forged Face Guard",
+      "character_id": "39fbc335-1a5a-4882-8cc6-a9680f1e8fad",
+      "character_name": "boople",
+      "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
+      "raid_id": "abdde587-f812-441a-ac62-446efacfdb86",
+      "item_dkp_value": 8
     }
   ]
 }
