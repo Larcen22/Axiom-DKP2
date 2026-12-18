@@ -66908,6 +66908,22 @@
       "username_id": "5c81c114-9af9-4fdf-abb6-e41e7d75306e",
       "raid_id": "8c62bdf2-c2a6-4f6a-be64-bb350f212093",
       "item_dkp_value": 23
+    },
+    {
+      "item": "Bulwark of Shimmering Steel",
+      "character_id": "23ca00fd-c6d6-480e-8edf-7df14e7b4c84",
+      "character_name": "Zerobia",
+      "username_id": "a4a2104a-9453-4eb0-8acb-4ea43ef22e06",
+      "raid_id": "1fabd17a-5429-4afc-a03f-b853fc211c46",
+      "item_dkp_value": 6
+    },
+    {
+      "item": "Bulwark of Shimmering Steel",
+      "character_id": "abaf418e-4557-44ec-a493-d41f40c66178",
+      "character_name": "Mofa",
+      "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
+      "raid_id": "1fabd17a-5429-4afc-a03f-b853fc211c46",
+      "item_dkp_value": 4
     }
   ]
 }
