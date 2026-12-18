@@ -311779,6 +311779,16 @@
       "unclaimed": [],
       "channel_id": "1583290027536945222",
       "summary_message_id": "1583290041319432283"
+    },
+    {
+      "raid_name": "Air Fire 3",
+      "date": "2026-12-17",
+      "raid_id": "abdde587-f812-441a-ac62-446efacfdb86",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583290055504560259",
+      "summary_message_id": "1583290076773748931"
     }
   ]
 }
