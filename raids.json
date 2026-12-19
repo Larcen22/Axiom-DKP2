@@ -312341,6 +312341,36 @@
       "raid_dkp_value": 1,
       "attendees": [],
       "unclaimed": []
+    },
+    {
+      "raid_name": "Water on time",
+      "date": "2026-12-18",
+      "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583648758564917319",
+      "summary_message_id": "1583648770334130240"
+    },
+    {
+      "raid_name": "Water 1",
+      "date": "2026-12-18",
+      "raid_id": "edb76080-8e3b-4044-9a42-0028c953e5a8",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583648788243943424",
+      "summary_message_id": "1583648820833554485"
+    },
+    {
+      "raid_name": "Water 2",
+      "date": "2026-12-18",
+      "raid_id": "cc8b9162-6119-48c0-858d-43c1a47e09d4",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583648839188095096",
+      "summary_message_id": "1583648854014689461"
     }
   ]
 }
