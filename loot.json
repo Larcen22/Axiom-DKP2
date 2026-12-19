@@ -66948,6 +66948,22 @@
       "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
       "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
       "item_dkp_value": 9
+    },
+    {
+      "item": "Gem Encrusted Axe",
+      "character_id": "c349e9bb-ef2f-4620-83ee-638d49bf7306",
+      "character_name": "Condiar",
+      "username_id": "5478297b-aad6-450b-a252-965d124b6091",
+      "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Elemental Leather Wrist Pattern",
+      "character_id": "3417a877-d710-4b83-8ec5-a050f629f4f3",
+      "character_name": "Slor",
+      "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
+      "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
+      "item_dkp_value": 12
     }
   ]
 }

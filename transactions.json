@@ -20455,6 +20455,60 @@
       "transaction_amount": -484,
       "reason": "Removed From Guild",
       "date": "2026-12-09T18:02:58.768651+00:00"
+    },
+    {
+      "transaction_id": "5a57c1c3-a50a-4251-b803-30f2c04ae975",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "AA25",
+      "transaction_amount": 5,
+      "reason": "Achievement: AA25",
+      "date": "2026-12-19T02:46:13.500261+00:00"
+    },
+    {
+      "transaction_id": "d5cd36b3-e2f1-45d2-9290-ed60277ecd7b",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "AA50",
+      "transaction_amount": 10,
+      "reason": "Achievement: AA50",
+      "date": "2026-12-19T02:46:13.500261+00:00"
+    },
+    {
+      "transaction_id": "249ce8b6-15c0-48de-bd99-b64e52029fad",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "AA100",
+      "transaction_amount": 15,
+      "reason": "Achievement: AA100",
+      "date": "2026-12-19T02:46:13.500261+00:00"
+    },
+    {
+      "transaction_id": "9692c7d8-8072-494c-9569-927d555baf98",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "MR60",
+      "transaction_amount": 3,
+      "reason": "Achievement: MR60",
+      "date": "2026-12-19T02:46:32.248922+00:00"
+    },
+    {
+      "transaction_id": "2c106419-0377-4686-8fbf-49658d4fd221",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "MR90",
+      "transaction_amount": 6,
+      "reason": "Achievement: MR90",
+      "date": "2026-12-19T02:46:32.248922+00:00"
+    },
+    {
+      "transaction_id": "41cfb09b-cb93-4422-9a71-4fb087e9d373",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "username": "Googly",
+      "type": "MR120",
+      "transaction_amount": 11,
+      "reason": "Achievement: MR120",
+      "date": "2026-12-19T02:46:32.248922+00:00"
     }
   ]
 }
