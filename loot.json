@@ -66932,6 +66932,22 @@
       "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
       "raid_id": "abdde587-f812-441a-ac62-446efacfdb86",
       "item_dkp_value": 8
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "77815c84-4c65-41ff-be93-38c8156d4ba0",
+      "character_name": "Maura",
+      "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+      "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
+      "item_dkp_value": 21
+    },
+    {
+      "item": "Elemental Silk Sleeve Pattern",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
+      "item_dkp_value": 9
     }
   ]
 }
