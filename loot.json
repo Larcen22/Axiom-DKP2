@@ -66964,6 +66964,14 @@
       "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
       "raid_id": "e30a0bca-9268-4d78-b700-7fd314d6e2dc",
       "item_dkp_value": 12
+    },
+    {
+      "item": "Elemental Silk Bracelet Pattern",
+      "character_id": "bb9ff6cf-63f1-4722-88dd-b2f1c076c588",
+      "character_name": "elementaal",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "edb76080-8e3b-4044-9a42-0028c953e5a8",
+      "item_dkp_value": 13
     }
   ]
 }
