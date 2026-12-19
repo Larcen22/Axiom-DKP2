@@ -312371,6 +312371,16 @@
       "unclaimed": [],
       "channel_id": "1583648839188095096",
       "summary_message_id": "1583648854014689461"
+    },
+    {
+      "raid_name": "Water 3",
+      "date": "2026-12-18",
+      "raid_id": "b922504a-1ac5-4971-af59-beacbf7782d3",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1583648870435528898",
+      "summary_message_id": "1583648892573057037"
     }
   ]
 }
