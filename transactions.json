@@ -20509,6 +20509,15 @@
       "transaction_amount": 11,
       "reason": "Achievement: MR120",
       "date": "2026-12-19T02:46:32.248922+00:00"
+    },
+    {
+      "transaction_id": "1fcb969d-d775-4652-9648-58641d3cb1bd",
+      "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
+      "username": "Rotsouls",
+      "type": "AA200",
+      "transaction_amount": 25,
+      "reason": "Achievement: AA200",
+      "date": "2026-12-20T21:31:35.642228+00:00"
     }
   ]
 }
