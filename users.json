@@ -11556,6 +11556,62 @@
           "level": 65,
           "character_id": "8a69fff5-a1c9-4c09-ab2c-709e75605465",
           "role": "main"
+        },
+        {
+          "name": "Awff",
+          "class": "Bard",
+          "race": "Vah Shir",
+          "level": 64,
+          "character_id": "aad94f3c-8f29-49ae-81f4-0c4f7a33e646",
+          "role": "alternate"
+        },
+        {
+          "name": "Plai",
+          "class": "Cleric",
+          "race": "High Elf",
+          "level": 64,
+          "character_id": "e78e243d-c5fb-4031-84a0-57bc1ffaa065",
+          "role": "alternate"
+        },
+        {
+          "name": "Irawniq",
+          "class": "Monk",
+          "race": "Human",
+          "level": 61,
+          "character_id": "afd679cb-4d91-49df-af8f-877f0728071c",
+          "role": "alternate"
+        },
+        {
+          "name": "Awiiwi",
+          "class": "Warrior",
+          "race": "Ogre",
+          "level": 61,
+          "character_id": "55d1ddcf-16b8-49a5-9999-830c8f3d5dfd",
+          "role": "alternate"
+        },
+        {
+          "name": "Addi",
+          "class": "Enchanter",
+          "race": "Dark Elf",
+          "level": 61,
+          "character_id": "75318f9f-7fa3-4bf2-85d8-9daf4d6ba4d0",
+          "role": "alternate"
+        },
+        {
+          "name": "Slogre",
+          "class": "Shaman",
+          "race": "Ogre",
+          "level": 60,
+          "character_id": "42c3474d-dd37-4dd8-b12e-939420cc36c7",
+          "role": "alternate"
+        },
+        {
+          "name": "Tripson",
+          "class": "Druid",
+          "race": "Halfling",
+          "level": 60,
+          "character_id": "58029862-19b7-4d9a-9023-fe0cfa6b7a90",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-20 16:25:16",
