@@ -11540,6 +11540,27 @@
       "ApplicationDate": "2026-11-24 21:35:11",
       "MembershipDate": "2026-12-15 12:00:26",
       "dkp_earned": 1
+    },
+    {
+      "username": "Akiiki",
+      "username_discord": "173248249451249664",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "rank": "applicant",
+      "available_dkp": 0,
+      "dkp_spent": 0,
+      "characters": [
+        {
+          "name": "Akiiki",
+          "class": "Beastlord",
+          "race": "Vah Shir",
+          "level": 65,
+          "character_id": "8a69fff5-a1c9-4c09-ab2c-709e75605465",
+          "role": "main"
+        }
+      ],
+      "ApplicationDate": "2026-12-20 16:25:16",
+      "MembershipDate": "",
+      "dkp_earned": 0
     }
   ]
 }
