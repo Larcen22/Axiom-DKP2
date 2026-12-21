@@ -67004,6 +67004,22 @@
       "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
       "raid_id": "b922504a-1ac5-4971-af59-beacbf7782d3",
       "item_dkp_value": 28
+    },
+    {
+      "item": "Earring of Vigor",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "d50f3a30-3ea4-4218-a97f-4cf6e6e75b52",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Shade Stone Amulet",
+      "character_id": "7a2ed59e-7930-4af4-bf78-cf412a428e11",
+      "character_name": "Redeekulous",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "d50f3a30-3ea4-4218-a97f-4cf6e6e75b52",
+      "item_dkp_value": 1
     }
   ]
 }
