@@ -20644,6 +20644,33 @@
       "transaction_amount": 25,
       "reason": "Achievement: AA200",
       "date": "2026-12-21T08:51:57.785220+00:00"
+    },
+    {
+      "transaction_id": "413f6808-67d6-4dc1-89a7-e9268611c3f5",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "MR60",
+      "transaction_amount": 3,
+      "reason": "Achievement: MR60",
+      "date": "2026-12-21T08:52:19.616643+00:00"
+    },
+    {
+      "transaction_id": "52d221c4-f931-4b48-91f8-eddbf2b9a749",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "MR90",
+      "transaction_amount": 6,
+      "reason": "Achievement: MR90",
+      "date": "2026-12-21T08:52:19.616643+00:00"
+    },
+    {
+      "transaction_id": "5fdf3800-51d0-4cd4-b02b-d04321a0c741",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "MR120",
+      "transaction_amount": 11,
+      "reason": "Achievement: MR120",
+      "date": "2026-12-21T08:52:19.616643+00:00"
     }
   ]
 }
