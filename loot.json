@@ -67111,14 +67111,6 @@
     },
     {
       "item": "Breastplate of Speed",
-      "character_id": "fd429267-9a3a-41d4-9b91-4e29c4be69ce",
-      "character_name": "Nightshayde",
-      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
-      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
-      "item_dkp_value": 2
-    },
-    {
-      "item": "Breastplate of Speed",
       "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
       "character_name": "Fortunae",
       "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
@@ -67140,6 +67132,54 @@
       "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
       "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Gloves of Dark Summoning",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 6
+    },
+    {
+      "item": "Gloves of Warding",
+      "character_id": "ce6d204f-ae68-430f-b8dd-42b8a27bf754",
+      "character_name": "Tayuya",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Gloves of Warding",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Bone Earring of Evasion",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 2
+    },
+    {
+      "item": "Bone Necklace of Battle",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Earring of Battle",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 13
     }
   ]
 }
