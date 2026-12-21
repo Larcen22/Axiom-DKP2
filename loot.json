@@ -67100,6 +67100,46 @@
       "username_id": "ac8ac580-643e-4df4-9a7d-80c25a08a31c",
       "raid_id": "d9405231-e31e-4b1f-a853-616471c1790b",
       "item_dkp_value": 3
+    },
+    {
+      "item": "Armguard of Purity",
+      "character_id": "cabd29ff-d074-48ac-b516-82cb32cb7783",
+      "character_name": "Yeahbill",
+      "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
+      "raid_id": "d9405231-e31e-4b1f-a853-616471c1790b",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Breastplate of Speed",
+      "character_id": "fd429267-9a3a-41d4-9b91-4e29c4be69ce",
+      "character_name": "Nightshayde",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 2
+    },
+    {
+      "item": "Breastplate of Speed",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Breastplate of Speed",
+      "character_id": "d808f36b-cab7-4428-9bae-d186e0d9a58c",
+      "character_name": "Amue",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Shroud of Vigor",
+      "character_id": "d808f36b-cab7-4428-9bae-d186e0d9a58c",
+      "character_name": "Amue",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "item_dkp_value": 1
     }
   ]
 }
