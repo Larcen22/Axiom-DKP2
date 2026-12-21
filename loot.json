@@ -67236,6 +67236,30 @@
       "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
       "raid_id": "bb5f98d7-1804-43e7-8133-49111feaed78",
       "item_dkp_value": 30
+    },
+    {
+      "item": "Wand of Tranquility",
+      "character_id": "c4874627-5405-42e0-9c7a-323d7d286516",
+      "character_name": "Inapp",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "10fbb334-639c-4cc3-91ce-2bf22d64b0af",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Umbracite Plate Leggings",
+      "character_id": "db093e8b-4af7-47dd-bb34-f49ca5ea6032",
+      "character_name": "Fortunae",
+      "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
+      "raid_id": "10fbb334-639c-4cc3-91ce-2bf22d64b0af",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Wand of Everlasting Water",
+      "character_id": "cabd29ff-d074-48ac-b516-82cb32cb7783",
+      "character_name": "Yeahbill",
+      "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
+      "raid_id": "10fbb334-639c-4cc3-91ce-2bf22d64b0af",
+      "item_dkp_value": 1
     }
   ]
 }
