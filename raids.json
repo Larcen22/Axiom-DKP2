@@ -313227,6 +313227,46 @@
       "unclaimed": [],
       "channel_id": "1583701573295407174",
       "summary_message_id": "1583701586339962922"
+    },
+    {
+      "raid_name": "Stardrakins VT on time",
+      "date": "2026-12-20",
+      "raid_id": "d50f3a30-3ea4-4218-a97f-4cf6e6e75b52",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1584385988506165349",
+      "summary_message_id": "1584386000011005966"
+    },
+    {
+      "raid_name": "Stardrakins VT 1",
+      "date": "2026-12-20",
+      "raid_id": "d9405231-e31e-4b1f-a853-616471c1790b",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1584386015852888139",
+      "summary_message_id": "1584386028846710945"
+    },
+    {
+      "raid_name": "Stardrakins VT 2",
+      "date": "2026-12-20",
+      "raid_id": "5e923565-4cc7-4f24-a0a3-f0e659ea9b19",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1584386043962986656",
+      "summary_message_id": "1584386058102247476"
+    },
+    {
+      "raid_name": "Stardrakins VT 3",
+      "date": "2026-12-20",
+      "raid_id": "bb5f98d7-1804-43e7-8133-49111feaed78",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1584386089161068644",
+      "summary_message_id": "1584386103920828540"
     }
   ]
 }
