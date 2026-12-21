@@ -20563,6 +20563,87 @@
       "transaction_amount": 15,
       "reason": "Achievement: Level65",
       "date": "2026-12-21T03:41:30.107668+00:00"
+    },
+    {
+      "transaction_id": "f51461b5-94d0-4f77-96ec-6290cedab7f4",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "Level46",
+      "transaction_amount": 1,
+      "reason": "Achievement: Level46",
+      "date": "2026-12-21T08:51:31.248076+00:00"
+    },
+    {
+      "transaction_id": "7b81ba12-d840-4746-b2b8-5af542560280",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "Level50",
+      "transaction_amount": 3,
+      "reason": "Achievement: Level50",
+      "date": "2026-12-21T08:51:31.248076+00:00"
+    },
+    {
+      "transaction_id": "fad31387-1d47-40b7-ad3f-3b6d51180aad",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "Level55",
+      "transaction_amount": 6,
+      "reason": "Achievement: Level55",
+      "date": "2026-12-21T08:51:31.248076+00:00"
+    },
+    {
+      "transaction_id": "0e6b03a5-8366-4102-aa20-5283e0b996e1",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "Level60",
+      "transaction_amount": 10,
+      "reason": "Achievement: Level60",
+      "date": "2026-12-21T08:51:31.248076+00:00"
+    },
+    {
+      "transaction_id": "c26a900a-f23e-4407-b308-4022df9c5d80",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "Level65",
+      "transaction_amount": 15,
+      "reason": "Achievement: Level65",
+      "date": "2026-12-21T08:51:31.248076+00:00"
+    },
+    {
+      "transaction_id": "53367458-ce4e-4436-91a7-240e8ef4bed9",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "AA25",
+      "transaction_amount": 5,
+      "reason": "Achievement: AA25",
+      "date": "2026-12-21T08:51:57.785220+00:00"
+    },
+    {
+      "transaction_id": "744177c2-de10-4c36-80f9-82adb98f3deb",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "AA50",
+      "transaction_amount": 10,
+      "reason": "Achievement: AA50",
+      "date": "2026-12-21T08:51:57.785220+00:00"
+    },
+    {
+      "transaction_id": "dab5467f-e4ab-4924-9dc4-9bd0cbd89325",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "AA100",
+      "transaction_amount": 15,
+      "reason": "Achievement: AA100",
+      "date": "2026-12-21T08:51:57.785220+00:00"
+    },
+    {
+      "transaction_id": "14ca6271-65a3-4331-b95b-bef4c71a9856",
+      "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
+      "username": "Akiiki",
+      "type": "AA200",
+      "transaction_amount": 25,
+      "reason": "Achievement: AA200",
+      "date": "2026-12-21T08:51:57.785220+00:00"
     }
   ]
 }

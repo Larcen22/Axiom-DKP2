@@ -11546,7 +11546,7 @@
       "username_discord": "173248249451249664",
       "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
       "rank": "applicant",
-      "available_dkp": 5,
+      "available_dkp": 95,
       "dkp_spent": 0,
       "characters": [
         {
@@ -11616,7 +11616,7 @@
       ],
       "ApplicationDate": "2026-12-20 16:25:16",
       "MembershipDate": "",
-      "dkp_earned": 5
+      "dkp_earned": 95
     }
   ]
 }
