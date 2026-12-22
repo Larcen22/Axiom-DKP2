@@ -3409,6 +3409,14 @@
           "role": "alternate",
           "level": 60,
           "race": "Half-Elf"
+        },
+        {
+          "name": "Biggo",
+          "class": "Cleric",
+          "race": "Erudite",
+          "level": 25,
+          "character_id": "22b3e906-dda7-4b86-befb-3bcf633bf2ee",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2025-09-02 19:25:03",
