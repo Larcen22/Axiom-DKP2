@@ -11366,6 +11366,14 @@
           "level": 65,
           "character_id": "39fbc335-1a5a-4882-8cc6-a9680f1e8fad",
           "role": "main"
+        },
+        {
+          "name": "scuz",
+          "class": "Cleric",
+          "race": "Human",
+          "level": 14,
+          "character_id": "d56a6985-de74-47d1-92ac-621a26a780e9",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-10-15 01:49:03",
