@@ -67260,6 +67260,30 @@
       "username_id": "94896c6d-9e53-4ace-923e-f171644bfd4b",
       "raid_id": "10fbb334-639c-4cc3-91ce-2bf22d64b0af",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Band of Elder Understanding",
+      "character_id": "3ec95bb2-7b83-4ca1-90ba-e2b492d18a4e",
+      "character_name": "Kiladyen",
+      "username_id": "ef9b2d9f-c471-4f72-84a0-23d8cf17361a",
+      "raid_id": "3c65f0d8-511b-48ea-80a2-a61c0a5cf7d0",
+      "item_dkp_value": 14
+    },
+    {
+      "item": "Cord of the Pyre",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "3c65f0d8-511b-48ea-80a2-a61c0a5cf7d0",
+      "item_dkp_value": 15
+    },
+    {
+      "item": "Flame Idol of Ro",
+      "character_id": "741ba1ff-f6cc-4167-ac7a-91c4875df6ae",
+      "character_name": "Dismy",
+      "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
+      "raid_id": "3c65f0d8-511b-48ea-80a2-a61c0a5cf7d0",
+      "item_dkp_value": 30
     }
   ]
 }
