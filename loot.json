@@ -67284,6 +67284,30 @@
       "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
       "raid_id": "3c65f0d8-511b-48ea-80a2-a61c0a5cf7d0",
       "item_dkp_value": 30
+    },
+    {
+      "item": "Essence of Fire",
+      "character_id": "76dbdc38-4525-43a9-936f-1fbb3844d1aa",
+      "character_name": "Tigg",
+      "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+      "raid_id": "0761d6d8-da2e-4174-a07e-813780bd5178",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Gleaming Mesh Girdle",
+      "character_id": "98a6fbf0-01da-4274-b6e0-e13413acedbb",
+      "character_name": "Stardrakin",
+      "username_id": "5c81c114-9af9-4fdf-abb6-e41e7d75306e",
+      "raid_id": "0761d6d8-da2e-4174-a07e-813780bd5178",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Immaculate Vest of the Fire Tyrant",
+      "character_id": "04fa147b-3d84-409c-9339-c2d6922a3e29",
+      "character_name": "Fushigi",
+      "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
+      "raid_id": "0761d6d8-da2e-4174-a07e-813780bd5178",
+      "item_dkp_value": 31
     }
   ]
 }
