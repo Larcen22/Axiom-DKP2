@@ -4049,6 +4049,14 @@
           "role": "main",
           "level": 65,
           "race": "Half-Elf"
+        },
+        {
+          "name": "Davos",
+          "class": "Rogue",
+          "race": "Barbarian",
+          "level": 65,
+          "character_id": "41cef488-2ec8-4371-894e-33d2af4f3f09",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2024-10-27 23:46:10",
