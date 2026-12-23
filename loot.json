@@ -67372,6 +67372,54 @@
       "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
       "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
       "item_dkp_value": 21
+    },
+    {
+      "item": "Elemental Silk Boot Pattern",
+      "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
+      "character_name": "Gargalondies",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 10
+    },
+    {
+      "item": "Elemental Boot Mold",
+      "character_id": "61363371-0d3a-44f9-87e4-a2e2574155ce",
+      "character_name": "Killman",
+      "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "76dbdc38-4525-43a9-936f-1fbb3844d1aa",
+      "character_name": "Tigg",
+      "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Phoenix Claw Talisman",
+      "character_id": "3417a877-d710-4b83-8ec5-a050f629f4f3",
+      "character_name": "Slor",
+      "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Elemental Chain Coif Pattern",
+      "character_id": "a53740b9-5310-4c76-bc27-533d03beb7c4",
+      "character_name": "Neki",
+      "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 30
+    },
+    {
+      "item": "Elemental Helm Mold",
+      "character_id": "ba619a76-a57b-4127-b7ab-f5e1af225dc8",
+      "character_name": "Darien",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 17
     }
   ]
 }
