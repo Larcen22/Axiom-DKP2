@@ -313731,6 +313731,16 @@
       "unclaimed": [],
       "channel_id": "1584436414173413421",
       "summary_message_id": "1584436425892565105"
+    },
+    {
+      "raid_name": "Monday Town Hall",
+      "date": "2026-12-22",
+      "raid_id": "3d3f5f69-9c55-4ed3-afc9-619d1efb0f98",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1585095269861687306",
+      "summary_message_id": "1585095281610072097"
     }
   ]
 }
