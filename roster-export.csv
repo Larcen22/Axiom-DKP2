@@ -156,13 +156,13 @@ Chaunce,moria,Cleric,60,Dwarf,alternate,member,265,265,0,2026-08-10 20:02:38,202
 Chaunce,rilifain,Druid,60,Wood Elf,alternate,member,265,265,0,2026-08-10 20:02:38,2026-08-31 12:01:04
 Clereron,Clereron,Cleric,60,High Elf,main,member,13,102,89,2026-01-09 20:23:09,2026-02-01 04:00:53
 Cloudspark,Cloudspark,Magician,52,Gnome,main,former,0,9,9,,
-Condiar,Larkorak,Shaman,25,Vah Shir,alternate,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Reiken,Wizard,21,Barbarian,alternate,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Becan,Druid,48,Halfling,alternate,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Condiar,Paladin,65,High Elf,main,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Phorest,Bard,30,Human,alternate,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Sargas,Magician,65,High Elf,main,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
-Condiar,Sslippy,Monk,22,Iksar,alternate,member,151,559,408,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Larkorak,Shaman,25,Vah Shir,alternate,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Reiken,Wizard,21,Barbarian,alternate,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Becan,Druid,48,Halfling,alternate,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Condiar,Paladin,65,High Elf,main,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Phorest,Bard,30,Human,alternate,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Sargas,Magician,65,High Elf,main,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
+Condiar,Sslippy,Monk,22,Iksar,alternate,member,146,559,413,2026-02-08 01:03:50,2026-03-01 01:15:51
 Corr,Iomaden,Rogue,14,Half-Elf,alternate,applicant,0,0,0,2026-04-22 06:23:13,
 Corr,Corr,Ranger,43,Halfling,main,applicant,0,0,0,2026-04-22 06:23:13,
 Craklyn,Craklyn,Monk,52,Iksar,main,officer,8,9,1,2024-11-01 18:20:10,
@@ -319,12 +319,12 @@ Gerien,Gerien,Druid,63,Wood Elf,main,member,31,70,39,2026-01-11 01:05:44,2026-02
 Gnokia,Ouya,Beastlord,60,Troll,alternate,member,153,535,382,2024-10-25 23:50:33,
 Gnokia,Gnokia,Warrior,60,Gnome,main,member,153,535,382,2024-10-25 23:50:33,
 Gnokia,Gnofat,Rogue,60,Gnome,main,member,153,535,382,2024-10-25 23:50:33,
-Gnomocidal,Jhena,Ranger,65,Half-Elf,main,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
-Gnomocidal,Razel,Enchanter,60,High Elf,alternate,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
-Gnomocidal,Foolsgold,Cleric,65,High Elf,alternate,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
-Gnomocidal,Gnomocidal,Warrior,65,Ogre,main,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
-Gnomocidal,Beeflord,Beastlord,58,Ogre,alternate,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
-Gnomocidal,Blackrook,Paladin,53,Human,alternate,member,127,469,342,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Jhena,Ranger,65,Half-Elf,main,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Razel,Enchanter,60,High Elf,alternate,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Foolsgold,Cleric,65,High Elf,alternate,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Gnomocidal,Warrior,65,Ogre,main,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Beeflord,Beastlord,58,Ogre,alternate,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
+Gnomocidal,Blackrook,Paladin,53,Human,alternate,member,120,469,349,2026-06-11 16:37:12,2026-07-02 17:00:34
 Googly,Googly,Necromancer,65,Iksar,main,applicant,76,166,90,2026-11-07 16:59:55,
 Googly,Gargalondies,Enchanter,65,High Elf,main,applicant,76,166,90,2026-11-07 16:59:55,
 Grihl,Grihl,Wizard,60,Dark Elf,main,former,0,1,1,,

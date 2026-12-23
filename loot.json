@@ -67420,6 +67420,22 @@
       "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
       "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
       "item_dkp_value": 17
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "d444b550-274e-4c46-bae0-f07abf11b385",
+      "character_name": "Foolsgold",
+      "username_id": "073d22be-d260-46d1-8cf3-bcf2d4bf1e04",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 7
+    },
+    {
+      "item": "Elemental Vambrace Mold",
+      "character_id": "c349e9bb-ef2f-4620-83ee-638d49bf7306",
+      "character_name": "Condiar",
+      "username_id": "5478297b-aad6-450b-a252-965d124b6091",
+      "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
+      "item_dkp_value": 5
     }
   ]
 }
