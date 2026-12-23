@@ -67324,6 +67324,54 @@
       "username_id": "fe027d6b-6ed9-4d3d-ab8a-e55b28734a13",
       "raid_id": "0761d6d8-da2e-4174-a07e-813780bd5178",
       "item_dkp_value": 28
+    },
+    {
+      "item": "Essence of Wind",
+      "character_id": "9f92115a-6ee1-45dc-906e-200992061de5",
+      "character_name": "Thiccsar",
+      "username_id": "f82efcb6-e245-4438-b7a9-e74bbdac3890",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Exquisite Phoenix Feather Mantle",
+      "character_id": "38825e99-94d7-4bc7-be52-41b0b7ed94d8",
+      "character_name": "Ethiria",
+      "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 40
+    },
+    {
+      "item": "Elemental Chain Pant Pattern",
+      "character_id": "5daf44bd-8523-4d6a-885a-073333632fbd",
+      "character_name": "Bravebrave",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 45
+    },
+    {
+      "item": "Xephyrus, Wand of the Flowing Wind",
+      "character_id": "abaf418e-4557-44ec-a493-d41f40c66178",
+      "character_name": "Mofa",
+      "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 26
+    },
+    {
+      "item": "Elemental Silk Bracelet Pattern",
+      "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
+      "character_name": "Gargalondies",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 8
+    },
+    {
+      "item": "Necklace of Reflected Flames",
+      "character_id": "39fbc335-1a5a-4882-8cc6-a9680f1e8fad",
+      "character_name": "boople",
+      "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
+      "raid_id": "52250b42-6c13-4577-892a-0ac42bc40939",
+      "item_dkp_value": 21
     }
   ]
 }
