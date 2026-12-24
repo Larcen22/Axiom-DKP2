@@ -11657,6 +11657,14 @@
           "level": 60,
           "character_id": "509ddcdd-1246-4688-8ad3-486e254cee18",
           "role": "main"
+        },
+        {
+          "name": "Lolas",
+          "class": "Druid",
+          "race": "Halfling",
+          "level": 53,
+          "character_id": "6ca0d6d2-ac85-41a8-b09d-d3e2a8a1c50e",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-23 19:46:59",
