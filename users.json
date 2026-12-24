@@ -11665,6 +11665,14 @@
           "level": 53,
           "character_id": "6ca0d6d2-ac85-41a8-b09d-d3e2a8a1c50e",
           "role": "alternate"
+        },
+        {
+          "name": "Txsavage",
+          "class": "Necromancer",
+          "race": "Dark Elf",
+          "level": 1,
+          "character_id": "19b4cbd7-4b40-4a74-9e89-14766a3da98e",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-23 19:46:59",
