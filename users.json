@@ -11641,6 +11641,27 @@
       "ApplicationDate": "2026-12-20 16:25:16",
       "MembershipDate": "",
       "dkp_earned": 120
+    },
+    {
+      "username": "Pecos",
+      "username_discord": "1080679855580004434",
+      "username_id": "174ff873-a9bf-452b-8606-a129dc2580ad",
+      "rank": "applicant",
+      "available_dkp": 0,
+      "dkp_spent": 0,
+      "characters": [
+        {
+          "name": "Pecos",
+          "class": "Bard",
+          "race": "Wood Elf",
+          "level": 60,
+          "character_id": "509ddcdd-1246-4688-8ad3-486e254cee18",
+          "role": "main"
+        }
+      ],
+      "ApplicationDate": "2026-12-23 19:46:59",
+      "MembershipDate": "",
+      "dkp_earned": 0
     }
   ]
 }
