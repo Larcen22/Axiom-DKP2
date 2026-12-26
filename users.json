@@ -2329,6 +2329,14 @@
           "level": 65,
           "character_id": "be44c7e4-752b-4dcb-8460-8fa8db6bb598",
           "role": "alternate"
+        },
+        {
+          "name": "Smokemeat",
+          "class": "Warrior",
+          "race": "Ogre",
+          "level": 25,
+          "character_id": "1bcca50c-3302-4308-9cb3-3e5c2907d676",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-03-22 16:14:59",
