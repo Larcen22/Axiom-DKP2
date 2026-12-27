@@ -3425,6 +3425,14 @@
           "level": 25,
           "character_id": "22b3e906-dda7-4b86-befb-3bcf633bf2ee",
           "role": "alternate"
+        },
+        {
+          "name": "tales",
+          "class": "Beastlord",
+          "race": "Iksar",
+          "level": 40,
+          "character_id": "31d3d5e9-2925-49f1-a426-c10c73dcd867",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2025-09-02 19:25:03",
