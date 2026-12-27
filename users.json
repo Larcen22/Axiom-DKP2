@@ -5783,6 +5783,14 @@
           "role": "alternate",
           "level": 65,
           "race": "Dark Elf"
+        },
+        {
+          "name": "Pamphlet",
+          "class": "Enchanter",
+          "race": "Dark Elf",
+          "level": 59,
+          "character_id": "8b707eac-b3af-4cbc-8fc1-a791e6f28465",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2025-12-22 01:59:03",
