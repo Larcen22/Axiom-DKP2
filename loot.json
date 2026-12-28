@@ -67676,6 +67676,54 @@
       "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
       "raid_id": "6e55396c-e040-4713-9604-5c7bf81ecdc2",
       "item_dkp_value": 22
+    },
+    {
+      "item": "Spiked Chain Leggings",
+      "character_id": "eb4cd6d6-f1b8-431b-b874-830cb172aa2b",
+      "character_name": "Susu",
+      "username_id": "9d5992e1-86ca-4cdd-bb60-d964f227edb1",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Shield of Energy",
+      "character_id": "be44c7e4-752b-4dcb-8460-8fa8db6bb598",
+      "character_name": "Brorez",
+      "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 12
+    },
+    {
+      "item": "Mask of Dark Thoughts",
+      "character_id": "6dee8232-bbda-47e8-a58d-c319fe38bdbc",
+      "character_name": "Puarella",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 2
+    },
+    {
+      "item": "Crown of Ambivalence",
+      "character_id": "a8fe6e83-cbfa-459f-bbc9-2c3cb9e9eb20",
+      "character_name": "Brunda",
+      "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 45
+    },
+    {
+      "item": "Thorny Chain Helm",
+      "character_id": "eb4cd6d6-f1b8-431b-b874-830cb172aa2b",
+      "character_name": "Susu",
+      "username_id": "9d5992e1-86ca-4cdd-bb60-d964f227edb1",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 13
+    },
+    {
+      "item": "Mark of Shadows",
+      "character_id": "5c63dcc9-8d99-45de-89f7-7377b25323c9",
+      "character_name": "Hinder",
+      "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "item_dkp_value": 1
     }
   ]
 }
