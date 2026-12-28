@@ -67452,6 +67452,62 @@
       "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
       "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
       "item_dkp_value": 7
+    },
+    {
+      "item": "Ring of Rage",
+      "character_id": "04fa147b-3d84-409c-9339-c2d6922a3e29",
+      "character_name": "Fushigi",
+      "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Shaded Amice",
+      "character_id": "a8fe6e83-cbfa-459f-bbc9-2c3cb9e9eb20",
+      "character_name": "Brunda",
+      "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Shadow Footpads",
+      "character_id": "04fa147b-3d84-409c-9339-c2d6922a3e29",
+      "character_name": "Fushigi",
+      "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Cloak of Icy Shadows",
+      "character_id": "396c15fa-de8a-4555-94bc-cb8ac4f7294a",
+      "character_name": "Bigdumb",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Bracer of the Silent Star",
+      "character_id": "6dee8232-bbda-47e8-a58d-c319fe38bdbc",
+      "character_name": "Puarella",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 10
+    },
+    {
+      "item": "Darkened Claw Amulet",
+      "character_id": "6dee8232-bbda-47e8-a58d-c319fe38bdbc",
+      "character_name": "Puarella",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Seething Mantle",
+      "character_id": "1bad577e-6293-473b-b53c-b5a7a38d95a1",
+      "character_name": "Darkthoughts",
+      "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 1
     }
   ]
 }
