@@ -314516,6 +314516,46 @@
       "unclaimed": [],
       "channel_id": "1585097090193817712",
       "summary_message_id": "1585097105687715961"
+    },
+    {
+      "raid_name": "Sunday Funday VT on time",
+      "date": "2026-12-27",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1586924687328288910",
+      "summary_message_id": "1586924700028895435"
+    },
+    {
+      "raid_name": "Sunday Funday VT 1",
+      "date": "2026-12-27",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1586924714738188383",
+      "summary_message_id": "1586924729212608543"
+    },
+    {
+      "raid_name": "Sunday Funday VT 2",
+      "date": "2026-12-27",
+      "raid_id": "6e55396c-e040-4713-9604-5c7bf81ecdc2",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1586924745121861815",
+      "summary_message_id": "1586924760074289243"
+    },
+    {
+      "raid_name": "Sunday Funday VT 3",
+      "date": "2026-12-27",
+      "raid_id": "56b346a7-c708-48dd-9e0b-b9b44d609b06",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1586924777669660763",
+      "summary_message_id": "1586924805918298133"
     }
   ]
 }
