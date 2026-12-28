@@ -67508,6 +67508,46 @@
       "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
       "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Cloak of Icy Shadows",
+      "character_id": "c349e9bb-ef2f-4620-83ee-638d49bf7306",
+      "character_name": "Condiar",
+      "username_id": "5478297b-aad6-450b-a252-965d124b6091",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Cloudy Mark",
+      "character_id": "55516dc4-8029-42c8-83ab-ef3f15a9537c",
+      "character_name": "Arrowheart",
+      "username_id": "60daf70e-be94-410a-9a11-48e06298f133",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Necklace of Endless Concepts",
+      "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
+      "character_name": "Gargalondies",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 16
+    },
+    {
+      "item": "Bone Chill Shield",
+      "character_id": "9ca18a68-d349-45ea-9661-f838589e0e1c",
+      "character_name": "Vagary",
+      "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Veil of Flames",
+      "character_id": "272b8c04-98d7-435f-966b-12d1908bac38",
+      "character_name": "Thecheat",
+      "username_id": "14b652d5-be05-4444-862d-e037d6ac0aa7",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 1
     }
   ]
 }
