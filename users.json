@@ -1873,9 +1873,9 @@
       "username_discord": "357949052836380673",
       "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
       "rank": "member",
-      "available_dkp": 240,
+      "available_dkp": 239,
       "dkp_earned": 1045,
-      "dkp_spent": 805,
+      "dkp_spent": 806,
       "dkp_adjustments": 7,
       "characters": [
         {
@@ -1955,9 +1955,9 @@
       "username_discord": "426237970111135744",
       "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
       "rank": "officer",
-      "available_dkp": 167,
+      "available_dkp": 166,
       "dkp_earned": 1735,
-      "dkp_spent": 1568,
+      "dkp_spent": 1569,
       "dkp_adjustments": 30,
       "characters": [
         {
@@ -2171,9 +2171,9 @@
       "username_discord": "163231270178914304",
       "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
       "rank": "member",
-      "available_dkp": 47,
+      "available_dkp": 32,
       "dkp_earned": 1996,
-      "dkp_spent": 1949,
+      "dkp_spent": 1964,
       "dkp_adjustments": 13,
       "characters": [
         {
@@ -2881,9 +2881,9 @@
       "username_discord": "191620432732880896",
       "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
       "rank": "member",
-      "available_dkp": 209,
-      "dkp_earned": 1479,
-      "dkp_spent": 1270,
+      "available_dkp": 207,
+      "dkp_earned": 1478,
+      "dkp_spent": 1271,
       "dkp_adjustments": 30,
       "characters": [
         {
@@ -6415,9 +6415,9 @@
       "username_discord": "404441629731192832",
       "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
       "rank": "member",
-      "available_dkp": 102,
+      "available_dkp": 99,
       "dkp_earned": 567,
-      "dkp_spent": 465,
+      "dkp_spent": 468,
       "dkp_adjustments": 0,
       "characters": [
         {
@@ -11594,8 +11594,8 @@
       "username_discord": "173248249451249664",
       "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
       "rank": "applicant",
-      "available_dkp": 122,
-      "dkp_spent": 0,
+      "available_dkp": 121,
+      "dkp_spent": 1,
       "characters": [
         {
           "name": "Akiiki",
