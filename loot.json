@@ -67596,6 +67596,54 @@
       "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
       "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Bracelet of the Shadow Hive",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 10
+    },
+    {
+      "item": "Obsidian Necklace",
+      "character_id": "e9a762af-d6a7-41d2-adc2-b17b3814f372",
+      "character_name": "Curare",
+      "username_id": "ff8c344e-03ce-4347-b1c1-036668ce5beb",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Belt of Dark Thought",
+      "character_id": "6dee8232-bbda-47e8-a58d-c319fe38bdbc",
+      "character_name": "Puarella",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "f23fd804-139f-4791-9647-e325407e62db",
+      "item_dkp_value": 25
+    },
+    {
+      "item": "Armguard of Piety",
+      "character_id": "be44c7e4-752b-4dcb-8460-8fa8db6bb598",
+      "character_name": "Brorez",
+      "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
+      "raid_id": "6e55396c-e040-4713-9604-5c7bf81ecdc2",
+      "item_dkp_value": 8
+    },
+    {
+      "item": "Shroud of Vigor",
+      "character_id": "526f86f7-d3dc-46cb-aaca-ddc35fc90656",
+      "character_name": "Googly",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "6e55396c-e040-4713-9604-5c7bf81ecdc2",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Lightbringers Earring",
+      "character_id": "0e0a0d12-519b-4756-b654-5e4b02784eb0",
+      "character_name": "Farbod",
+      "username_id": "fe027d6b-6ed9-4d3d-ab8a-e55b28734a13",
+      "raid_id": "6e55396c-e040-4713-9604-5c7bf81ecdc2",
+      "item_dkp_value": 7
     }
   ]
 }
