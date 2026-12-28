@@ -11697,6 +11697,14 @@
           "level": 1,
           "character_id": "19b4cbd7-4b40-4a74-9e89-14766a3da98e",
           "role": "alternate"
+        },
+        {
+          "name": "Cowpunch",
+          "class": "Monk",
+          "race": "Iksar",
+          "level": 1,
+          "character_id": "104438b6-5d30-456f-ba58-35b2ea3dec75",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-23 19:46:59",
