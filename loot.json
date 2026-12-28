@@ -67436,6 +67436,22 @@
       "username_id": "5478297b-aad6-450b-a252-965d124b6091",
       "raid_id": "1c4dc070-91a5-405b-840d-717a06145aa6",
       "item_dkp_value": 5
+    },
+    {
+      "item": "Ring of Rage",
+      "character_id": "38825e99-94d7-4bc7-be52-41b0b7ed94d8",
+      "character_name": "Ethiria",
+      "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 3
+    },
+    {
+      "item": "Shaded Amice",
+      "character_id": "6dee8232-bbda-47e8-a58d-c319fe38bdbc",
+      "character_name": "Puarella",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "9e60eb70-d524-42d4-96b2-2d159ca8f706",
+      "item_dkp_value": 7
     }
   ]
 }
