@@ -67772,6 +67772,46 @@
       "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
       "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
       "item_dkp_value": 6
+    },
+    {
+      "item": "Elemental Leather Helm Pattern",
+      "character_id": "7dc13d2f-a661-4ea0-8a40-4a01e56c9f27",
+      "character_name": "Nethi",
+      "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
+      "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Pulsing Emerald Hoop",
+      "character_id": "a72aa347-db1a-4c59-b1bb-7603f1de0124",
+      "character_name": "Clixxar",
+      "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
+      "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Wristguard of Keen Vision",
+      "character_id": "7dc13d2f-a661-4ea0-8a40-4a01e56c9f27",
+      "character_name": "Nethi",
+      "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
+      "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
+      "item_dkp_value": 27
+    },
+    {
+      "item": "Wristguard of Keen Vision",
+      "character_id": "e0d8299b-66fd-41bd-b39e-363bd35cfd97",
+      "character_name": "Ayyini",
+      "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+      "raid_id": "2930ad01-ef6f-41f9-bb43-5ca95cae644d",
+      "item_dkp_value": 17
+    },
+    {
+      "item": "Lute of the Flowing Waters",
+      "character_id": "509ddcdd-1246-4688-8ad3-486e254cee18",
+      "character_name": "Pecos",
+      "username_id": "174ff873-a9bf-452b-8606-a129dc2580ad",
+      "raid_id": "2930ad01-ef6f-41f9-bb43-5ca95cae644d",
+      "item_dkp_value": 1
     }
   ]
 }
