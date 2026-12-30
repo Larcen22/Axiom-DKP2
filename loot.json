@@ -67828,6 +67828,54 @@
       "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
       "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
       "item_dkp_value": 8
+    },
+    {
+      "item": "Elemental Chain Sleeve Pattern",
+      "character_id": "d2abd2bc-5deb-4f1d-b472-390ee78c0cb8",
+      "character_name": "Cusswords",
+      "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 20
+    },
+    {
+      "item": "Moss Encrusted Band",
+      "character_id": "d2abd2bc-5deb-4f1d-b472-390ee78c0cb8",
+      "character_name": "Cusswords",
+      "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 22
+    },
+    {
+      "item": "Elemental Bracer Mold",
+      "character_id": "5c63dcc9-8d99-45de-89f7-7377b25323c9",
+      "character_name": "Hinder",
+      "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 12
+    },
+    {
+      "item": "Elemental Silk Bracelet Pattern",
+      "character_id": "a8fe6e83-cbfa-459f-bbc9-2c3cb9e9eb20",
+      "character_name": "Brunda",
+      "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 15
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "5c63dcc9-8d99-45de-89f7-7377b25323c9",
+      "character_name": "Hinder",
+      "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 8
+    },
+    {
+      "item": "Elemental Leather Wrist Pattern",
+      "character_id": "7dc13d2f-a661-4ea0-8a40-4a01e56c9f27",
+      "character_name": "Nethi",
+      "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 6
     }
   ]
 }

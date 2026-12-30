@@ -1519,8 +1519,8 @@
       "username_discord": "689993721085034496",
       "username_id": "5478297b-aad6-450b-a252-965d124b6091",
       "rank": "member",
-      "available_dkp": 152,
-      "dkp_earned": 566,
+      "available_dkp": 153,
+      "dkp_earned": 567,
       "dkp_spent": 414,
       "dkp_adjustments": 10,
       "characters": [
@@ -1627,8 +1627,8 @@
       "username_discord": "1008595262308110417",
       "username_id": "c323b20e-4329-415b-888c-d40c13781a10",
       "rank": "officer",
-      "available_dkp": 83,
-      "dkp_earned": 1845,
+      "available_dkp": 84,
+      "dkp_earned": 1846,
       "dkp_spent": 1762,
       "dkp_adjustments": 2,
       "characters": [
@@ -1781,8 +1781,8 @@
       "username_discord": "264171032208867348",
       "username_id": "f82efcb6-e245-4438-b7a9-e74bbdac3890",
       "rank": "member",
-      "available_dkp": 464,
-      "dkp_earned": 1288,
+      "available_dkp": 465,
+      "dkp_earned": 1289,
       "dkp_spent": 824,
       "dkp_adjustments": 2,
       "characters": [
@@ -1873,9 +1873,9 @@
       "username_discord": "357949052836380673",
       "username_id": "cf4dbde5-6f41-4f60-ab1f-275d60fa4903",
       "rank": "member",
-      "available_dkp": 216,
-      "dkp_earned": 1051,
-      "dkp_spent": 835,
+      "available_dkp": 211,
+      "dkp_earned": 1052,
+      "dkp_spent": 841,
       "dkp_adjustments": 7,
       "characters": [
         {
@@ -1955,8 +1955,8 @@
       "username_discord": "426237970111135744",
       "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
       "rank": "officer",
-      "available_dkp": 155,
-      "dkp_earned": 1741,
+      "available_dkp": 156,
+      "dkp_earned": 1742,
       "dkp_spent": 1586,
       "dkp_adjustments": 30,
       "characters": [
@@ -2087,9 +2087,9 @@
       "username_discord": "108730067458265088",
       "username_id": "98f33843-6bf4-41ff-988a-7177fcf38454",
       "rank": "member",
-      "available_dkp": 184,
-      "dkp_earned": 505,
-      "dkp_spent": 321,
+      "available_dkp": 143,
+      "dkp_earned": 506,
+      "dkp_spent": 363,
       "dkp_adjustments": 4,
       "characters": [
         {
@@ -2271,8 +2271,8 @@
       "username_discord": "715727085154599003",
       "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
       "rank": "member",
-      "available_dkp": 194,
-      "dkp_earned": 601,
+      "available_dkp": 195,
+      "dkp_earned": 602,
       "dkp_spent": 407,
       "dkp_adjustments": 1,
       "characters": [
@@ -2301,8 +2301,8 @@
       "username_discord": "551937731530457090",
       "username_id": "e16329d7-72d5-4160-85cd-d72a702ab9af",
       "rank": "member",
-      "available_dkp": 196,
-      "dkp_earned": 431,
+      "available_dkp": 197,
+      "dkp_earned": 432,
       "dkp_spent": 235,
       "dkp_adjustments": 0,
       "characters": [
@@ -2310,7 +2310,7 @@
           "name": "Moroder",
           "class": "Bard",
           "character_id": "6346bb3c-cbf7-4c91-a572-9c5a93c74242",
-          "role": "main",
+          "role": "alternate",
           "level": 65,
           "race": "Half-Elf"
         },
@@ -2328,7 +2328,7 @@
           "race": "Gnome",
           "level": 65,
           "character_id": "be44c7e4-752b-4dcb-8460-8fa8db6bb598",
-          "role": "alternate"
+          "role": "main"
         },
         {
           "name": "Smokemeat",
@@ -2881,9 +2881,9 @@
       "username_discord": "191620432732880896",
       "username_id": "e096d066-d8e3-44e3-9be6-24975c223514",
       "rank": "member",
-      "available_dkp": 211,
-      "dkp_earned": 1483,
-      "dkp_spent": 1272,
+      "available_dkp": 192,
+      "dkp_earned": 1484,
+      "dkp_spent": 1292,
       "dkp_adjustments": 30,
       "characters": [
         {
@@ -2898,7 +2898,7 @@
           "name": "Hinder",
           "class": "Warrior",
           "character_id": "5c63dcc9-8d99-45de-89f7-7377b25323c9",
-          "role": "alternate",
+          "role": "main",
           "level": 62,
           "race": "Dark Elf"
         },
@@ -2914,7 +2914,7 @@
           "name": "Vagary",
           "class": "Shadow Knight",
           "character_id": "9ca18a68-d349-45ea-9661-f838589e0e1c",
-          "role": "main",
+          "role": "alternate",
           "level": 65,
           "race": "Dark Elf"
         },
@@ -3121,8 +3121,8 @@
       "username_discord": "1471577913714544793",
       "username_id": "f824e9c8-f965-4706-989b-2b8def1d6544",
       "rank": "member",
-      "available_dkp": 67,
-      "dkp_earned": 711,
+      "available_dkp": 68,
+      "dkp_earned": 712,
       "dkp_spent": 644,
       "dkp_adjustments": 0,
       "characters": [
@@ -3159,8 +3159,8 @@
       "username_discord": "1288581971093487718",
       "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
       "rank": "member",
-      "available_dkp": 465,
-      "dkp_earned": 1436,
+      "available_dkp": 466,
+      "dkp_earned": 1437,
       "dkp_spent": 971,
       "dkp_adjustments": 16,
       "characters": [
@@ -3351,8 +3351,8 @@
       "username_discord": "457751129384681494",
       "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
       "rank": "member",
-      "available_dkp": 176,
-      "dkp_earned": 971,
+      "available_dkp": 177,
+      "dkp_earned": 972,
       "dkp_spent": 795,
       "dkp_adjustments": 4,
       "characters": [
@@ -3381,8 +3381,8 @@
       "username_discord": "269927503945007113",
       "username_id": "20c1ed1a-269b-41bf-9837-3baf610ea046",
       "rank": "member",
-      "available_dkp": 727,
-      "dkp_earned": 1449,
+      "available_dkp": 728,
+      "dkp_earned": 1450,
       "dkp_spent": 722,
       "dkp_adjustments": 15,
       "characters": [
@@ -3487,8 +3487,8 @@
       "username_discord": "296089329368039424",
       "username_id": "79d06b75-3fb6-40ea-87b5-69f353eff052",
       "rank": "officer",
-      "available_dkp": 446,
-      "dkp_earned": 1832,
+      "available_dkp": 447,
+      "dkp_earned": 1833,
       "dkp_spent": 1386,
       "dkp_adjustments": 2,
       "characters": [
@@ -3549,8 +3549,8 @@
       "username_discord": "559348055422533672",
       "username_id": "afcf0df8-ed65-4e5c-bb8c-fc85acdd927e",
       "rank": "member",
-      "available_dkp": 240,
-      "dkp_earned": 440,
+      "available_dkp": 241,
+      "dkp_earned": 441,
       "dkp_spent": 200,
       "dkp_adjustments": 0,
       "characters": [
@@ -3576,7 +3576,7 @@
           "race": "High Elf",
           "level": 65,
           "character_id": "7878a449-654e-4b9f-93c6-fcd007cf2505",
-          "role": "alternate"
+          "role": "main"
         }
       ],
       "ApplicationDate": "2026-03-21 18:53:28",
@@ -3587,8 +3587,8 @@
       "username_discord": "351487869505765392",
       "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
       "rank": "member",
-      "available_dkp": 57,
-      "dkp_earned": 1530,
+      "available_dkp": 58,
+      "dkp_earned": 1531,
       "dkp_spent": 1473,
       "dkp_adjustments": 8,
       "characters": [
@@ -3604,7 +3604,7 @@
           "name": "Bigdumb",
           "class": "Warrior",
           "character_id": "396c15fa-de8a-4555-94bc-cb8ac4f7294a",
-          "role": "alternate",
+          "role": "main",
           "level": 65,
           "race": "Wood Elf"
         },
@@ -3652,7 +3652,7 @@
           "name": "Somersault",
           "class": "Rogue",
           "character_id": "aa397d4c-2b7a-4454-a972-12f0857df70f",
-          "role": "main",
+          "role": "alternate",
           "level": 65,
           "race": "Dwarf"
         },
@@ -3697,8 +3697,8 @@
       "username_discord": "237426304750845952",
       "username_id": "3fa2b98e-c146-4bbd-b8cc-4fdc084f84f0",
       "rank": "member",
-      "available_dkp": 143,
-      "dkp_earned": 985,
+      "available_dkp": 144,
+      "dkp_earned": 986,
       "dkp_spent": 842,
       "dkp_adjustments": 1,
       "characters": [
@@ -3743,8 +3743,8 @@
       "username_discord": "367514694040158208",
       "username_id": "b3824a6c-51cc-4804-bf74-8340a9c0e2ae",
       "rank": "member",
-      "available_dkp": 267,
-      "dkp_earned": 956,
+      "available_dkp": 268,
+      "dkp_earned": 957,
       "dkp_spent": 689,
       "dkp_adjustments": 2,
       "characters": [
@@ -3805,8 +3805,8 @@
       "username_discord": "225048452537516033",
       "username_id": "d50788cc-0f1d-4539-9c20-a273d60b61c8",
       "rank": "member",
-      "available_dkp": 316,
-      "dkp_earned": 961,
+      "available_dkp": 317,
+      "dkp_earned": 962,
       "dkp_spent": 645,
       "dkp_adjustments": 7,
       "characters": [
@@ -4083,8 +4083,8 @@
       "username_discord": "138494705687068672",
       "username_id": "b3dc55d6-9406-4e57-94ca-2fcf393d7cb5",
       "rank": "member",
-      "available_dkp": 11,
-      "dkp_earned": 1081,
+      "available_dkp": 12,
+      "dkp_earned": 1082,
       "dkp_spent": 1070,
       "dkp_adjustments": 4,
       "characters": [
@@ -4161,8 +4161,8 @@
       "username_discord": "299759998991597569",
       "username_id": "14b652d5-be05-4444-862d-e037d6ac0aa7",
       "rank": "officer",
-      "available_dkp": 322,
-      "dkp_earned": 1852,
+      "available_dkp": 323,
+      "dkp_earned": 1853,
       "dkp_spent": 1530,
       "dkp_adjustments": 34,
       "characters": [
@@ -4247,8 +4247,8 @@
       "username_discord": "243247923565953025",
       "username_id": "5626495f-436a-437b-9853-24b473c89494",
       "rank": "member",
-      "available_dkp": 184,
-      "dkp_earned": 969,
+      "available_dkp": 185,
+      "dkp_earned": 970,
       "dkp_spent": 785,
       "dkp_adjustments": 3,
       "characters": [
@@ -4455,9 +4455,9 @@
       "username_discord": "982050213592178708",
       "username_id": "8451a4c2-5769-4608-b070-01757d00867c",
       "rank": "member",
-      "available_dkp": 129,
-      "dkp_earned": 358,
-      "dkp_spent": 229,
+      "available_dkp": 115,
+      "dkp_earned": 359,
+      "dkp_spent": 244,
       "dkp_adjustments": 0,
       "characters": [
         {
@@ -4561,8 +4561,8 @@
       "username_discord": "202590249665298432",
       "username_id": "97e94b29-f19c-43a9-a0a1-97594b628ad4",
       "rank": "member",
-      "available_dkp": 328,
-      "dkp_earned": 1601,
+      "available_dkp": 329,
+      "dkp_earned": 1602,
       "dkp_spent": 1273,
       "dkp_adjustments": 49,
       "characters": [
@@ -4615,8 +4615,8 @@
       "username_discord": "713857411756327002",
       "username_id": "55739b7b-e01c-438b-ba85-2199144dbd1d",
       "rank": "member",
-      "available_dkp": 179,
-      "dkp_earned": 870,
+      "available_dkp": 180,
+      "dkp_earned": 871,
       "dkp_spent": 691,
       "dkp_adjustments": 2,
       "characters": [
@@ -4691,8 +4691,8 @@
       "username_discord": "572160645739577375",
       "username_id": "a4a2104a-9453-4eb0-8acb-4ea43ef22e06",
       "rank": "officer",
-      "available_dkp": 254,
-      "dkp_earned": 2059,
+      "available_dkp": 255,
+      "dkp_earned": 2060,
       "dkp_spent": 1805,
       "dkp_adjustments": 0,
       "characters": [
@@ -4729,8 +4729,8 @@
       "username_discord": "210199383537483777",
       "username_id": "5dd6add1-ddbd-4963-b5fa-734846a5eee9",
       "rank": "member",
-      "available_dkp": 421,
-      "dkp_earned": 1080,
+      "available_dkp": 422,
+      "dkp_earned": 1081,
       "dkp_spent": 659,
       "dkp_adjustments": 9,
       "characters": [
@@ -4783,8 +4783,8 @@
       "username_discord": "175247038554832896",
       "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
       "rank": "member",
-      "available_dkp": 29,
-      "dkp_earned": 1009,
+      "available_dkp": 30,
+      "dkp_earned": 1010,
       "dkp_spent": 980,
       "dkp_adjustments": 18,
       "characters": [
@@ -5221,8 +5221,8 @@
       "username_discord": "530940442871857182",
       "username_id": "735a62db-ec4b-4d9a-8579-08f752c8730b",
       "rank": "member",
-      "available_dkp": 379,
-      "dkp_earned": 697,
+      "available_dkp": 380,
+      "dkp_earned": 698,
       "dkp_spent": 318,
       "dkp_adjustments": 3,
       "characters": [
@@ -5275,8 +5275,8 @@
       "username_discord": "576213229374668831",
       "username_id": "49be8463-5d98-408f-822f-22249ca1c4a9",
       "rank": "officer",
-      "available_dkp": 375,
-      "dkp_earned": 1998,
+      "available_dkp": 376,
+      "dkp_earned": 1999,
       "dkp_spent": 1623,
       "dkp_adjustments": 6,
       "characters": [
@@ -5451,8 +5451,8 @@
       "username_discord": "101427407730270208",
       "username_id": "60daf70e-be94-410a-9a11-48e06298f133",
       "rank": "member",
-      "available_dkp": 143,
-      "dkp_earned": 595,
+      "available_dkp": 144,
+      "dkp_earned": 596,
       "dkp_spent": 452,
       "dkp_adjustments": 2,
       "characters": [
@@ -5478,7 +5478,7 @@
           "race": "Ogre",
           "level": 65,
           "character_id": "98313bfe-057c-49aa-803b-999568cc93f2",
-          "role": "main"
+          "role": "alternate"
         },
         {
           "name": "Remkis",
@@ -5494,7 +5494,7 @@
           "race": "Wood Elf",
           "level": 65,
           "character_id": "303a8ab7-80fe-4584-a27f-b6d16da68eb0",
-          "role": "alternate"
+          "role": "main"
         },
         {
           "name": "Wings",
@@ -5763,8 +5763,8 @@
       "username_discord": "318600700021964801",
       "username_id": "fe027d6b-6ed9-4d3d-ab8a-e55b28734a13",
       "rank": "member",
-      "available_dkp": 127,
-      "dkp_earned": 627,
+      "available_dkp": 128,
+      "dkp_earned": 628,
       "dkp_spent": 500,
       "dkp_adjustments": 0,
       "characters": [
@@ -5893,8 +5893,8 @@
       "username_discord": "332157297998561290",
       "username_id": "be64d056-3fa1-41a5-a319-a8ed8f6fb40d",
       "rank": "member",
-      "available_dkp": 113,
-      "dkp_earned": 1233,
+      "available_dkp": 114,
+      "dkp_earned": 1234,
       "dkp_spent": 1120,
       "dkp_adjustments": 12,
       "characters": [
@@ -6415,8 +6415,8 @@
       "username_discord": "404441629731192832",
       "username_id": "de897919-f8e1-4abc-a961-74ab72dee61f",
       "rank": "member",
-      "available_dkp": 89,
-      "dkp_earned": 572,
+      "available_dkp": 90,
+      "dkp_earned": 573,
       "dkp_spent": 483,
       "dkp_adjustments": 0,
       "characters": [
@@ -7091,8 +7091,8 @@
       "username_discord": "156916937660694529",
       "username_id": "9d5992e1-86ca-4cdd-bb60-d964f227edb1",
       "rank": "member",
-      "available_dkp": 90,
-      "dkp_earned": 802,
+      "available_dkp": 91,
+      "dkp_earned": 803,
       "dkp_spent": 712,
       "dkp_adjustments": 0,
       "characters": [
@@ -11272,7 +11272,7 @@
       "username_discord": "682857397940912160",
       "username_id": "fcd24ba1-6492-4d8c-8799-f497b1d0fb0f",
       "rank": "member",
-      "available_dkp": 147,
+      "available_dkp": 148,
       "dkp_spent": 150,
       "characters": [
         {
@@ -11302,7 +11302,7 @@
       ],
       "ApplicationDate": "2026-08-17 16:37:34",
       "MembershipDate": "2026-09-07 12:01:58",
-      "dkp_earned": 297
+      "dkp_earned": 298
     },
     {
       "username": "Fullmetal",
@@ -11380,7 +11380,7 @@
       "username_discord": "623269137023500295",
       "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
       "rank": "member",
-      "available_dkp": 52,
+      "available_dkp": 53,
       "dkp_spent": 45,
       "characters": [
         {
@@ -11418,7 +11418,7 @@
       ],
       "ApplicationDate": "2026-10-15 01:49:03",
       "MembershipDate": "2026-11-21 12:00:37",
-      "dkp_earned": 97
+      "dkp_earned": 98
     },
     {
       "username": "Lynard",
@@ -11536,7 +11536,7 @@
       "username_discord": "731393932734496768",
       "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
       "rank": "applicant",
-      "available_dkp": 51,
+      "available_dkp": 52,
       "dkp_spent": 123,
       "characters": [
         {
@@ -11558,7 +11558,7 @@
       ],
       "ApplicationDate": "2026-11-07 16:59:55",
       "MembershipDate": "",
-      "dkp_earned": 174
+      "dkp_earned": 175
     },
     {
       "username": "Vaelgrim",
@@ -11594,7 +11594,7 @@
       "username_discord": "173248249451249664",
       "username_id": "b817bbe6-43e2-4f40-ad67-51e4b40b7703",
       "rank": "applicant",
-      "available_dkp": 126,
+      "available_dkp": 127,
       "dkp_spent": 1,
       "characters": [
         {
@@ -11664,7 +11664,7 @@
       ],
       "ApplicationDate": "2026-12-20 16:25:16",
       "MembershipDate": "",
-      "dkp_earned": 127
+      "dkp_earned": 128
     },
     {
       "username": "Pecos",
