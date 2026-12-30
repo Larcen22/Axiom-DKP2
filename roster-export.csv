@@ -286,11 +286,11 @@ Fivez,Exolus,Enchanter,60,Erudite,alternate,member,15,299,284,2025-01-12 14:39:1
 Flikin,Flikin,Ranger,45,Wood Elf,main,member,0,0,0,2025-12-08 10:21:13,2026-01-08 08:41:54
 Floppin,Floppin,Monk,60,Iksar,main,member,14,108,94,2026-01-09 20:23:10,2026-02-01 04:01:05
 Freon,Freon,Paladin,57,Dwarf,main,inactive,78,178,100,2025-03-16 17:17:42,
-Frodolas,Nazguul,Necromancer,52,Iksar,alternate,member,180,871,691,2025-01-03 20:19:43,2025-01-20 21:16:20
-Frodolas,Frodolas,Ranger,65,Halfling,main,member,180,871,691,2025-01-03 20:19:43,2025-01-20 21:16:20
-Frodolas,Gorjilla,Beastlord,18,Iksar,alternate,member,180,871,691,2025-01-03 20:19:43,2025-01-20 21:16:20
-Frodolas,Ahliu,Cleric,65,Gnome,main,member,180,871,691,2025-01-03 20:19:43,2025-01-20 21:16:20
-Frodolas,Darkknyght,Shadow Knight,51,Gnome,alternate,member,180,871,691,2025-01-03 20:19:43,2025-01-20 21:16:20
+Frodolas,Nazguul,Necromancer,52,Iksar,alternate,member,170,871,701,2025-01-03 20:19:43,2025-01-20 21:16:20
+Frodolas,Frodolas,Ranger,65,Halfling,main,member,170,871,701,2025-01-03 20:19:43,2025-01-20 21:16:20
+Frodolas,Gorjilla,Beastlord,18,Iksar,alternate,member,170,871,701,2025-01-03 20:19:43,2025-01-20 21:16:20
+Frodolas,Ahliu,Cleric,65,Gnome,main,member,170,871,701,2025-01-03 20:19:43,2025-01-20 21:16:20
+Frodolas,Darkknyght,Shadow Knight,51,Gnome,alternate,member,170,871,701,2025-01-03 20:19:43,2025-01-20 21:16:20
 Fullmetal,Fullmetal,Rogue,60,Dark Elf,main,applicant,3,4,1,2026-08-25 19:47:52,
 Furted,Furted,Warrior,60,Dwarf,main,inactive,203,575,372,2024-12-30 04:48:02,
 Furted,Funnas,Druid,47,Halfling,alternate,inactive,203,575,372,2024-12-30 04:48:02,
@@ -326,8 +326,8 @@ Gnomocidal,Foolsgold,Cleric,65,High Elf,alternate,member,94,474,380,2026-06-11 1
 Gnomocidal,Gnomocidal,Warrior,65,Ogre,main,member,94,474,380,2026-06-11 16:37:12,2026-07-02 17:00:34
 Gnomocidal,Beeflord,Beastlord,58,Ogre,alternate,member,94,474,380,2026-06-11 16:37:12,2026-07-02 17:00:34
 Gnomocidal,Blackrook,Paladin,53,Human,alternate,member,94,474,380,2026-06-11 16:37:12,2026-07-02 17:00:34
-Googly,Googly,Necromancer,65,Iksar,main,applicant,52,175,123,2026-11-07 16:59:55,
-Googly,Gargalondies,Enchanter,65,High Elf,main,applicant,52,175,123,2026-11-07 16:59:55,
+Googly,Googly,Necromancer,65,Iksar,main,applicant,46,175,129,2026-11-07 16:59:55,
+Googly,Gargalondies,Enchanter,65,High Elf,main,applicant,46,175,129,2026-11-07 16:59:55,
 Grihl,Grihl,Wizard,60,Dark Elf,main,former,0,1,1,,
 Gwydon,Gwydon,Wizard,54,Erudite,main,member,0,0,0,2025-09-06 00:03:06,2025-09-06 00:06:07
 Haji,Haji,Paladin,39,Half-Elf,main,applicant,0,0,0,2026-04-06 14:55:12,
@@ -682,15 +682,15 @@ Setwo,Schro,Monk,60,Human,main,member,27,440,413,2026-01-06 18:40:14,2026-01-27 
 Setwo,Haywoodd,Enchanter,49,Human,alternate,member,27,440,413,2026-01-06 18:40:14,2026-01-27 02:11:41
 Setwo,Pyed,Bard,8,Half-Elf,alternate,member,27,440,413,2026-01-06 18:40:14,2026-01-27 02:11:41
 Setwo,Setwo,Necromancer,60,Human,main,member,27,440,413,2026-01-06 18:40:14,2026-01-27 02:11:41
-Sever,Sever,Wizard,65,Dark Elf,main,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Hinder,Warrior,62,Dark Elf,main,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Clamor,Bard,1,Wood Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Vagary,Shadow Knight,65,Dark Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Vesyla,Ranger,57,Wood Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Wane,Beastlord,1,Wood Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Snick,Beastlord,12,Wood Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Elzyana,Necromancer,12,Dark Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
-Sever,Aside,Cleric,16,Dark Elf,alternate,member,192,1484,1292,2024-11-23 21:40:39,
+Sever,Sever,Wizard,65,Dark Elf,main,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Hinder,Warrior,62,Dark Elf,main,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Clamor,Bard,1,Wood Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Vagary,Shadow Knight,65,Dark Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Vesyla,Ranger,57,Wood Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Wane,Beastlord,1,Wood Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Snick,Beastlord,12,Wood Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Elzyana,Necromancer,12,Dark Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
+Sever,Aside,Cleric,16,Dark Elf,alternate,member,193,1485,1292,2024-11-23 21:40:39,
 Shaamn,Shaamn,Shaman,53,Barbarian,main,member,0,0,0,2025-12-11 05:37:44,2025-12-31 18:15:01
 Shakur,Shakur,Shadow Knight,60,Ogre,main,inactive,45,59,14,2024-10-25 22:50:16,
 Shamis,Loone,Bard,60,Wood Elf,main,member,1,65,64,2026-04-29 23:27:45,
