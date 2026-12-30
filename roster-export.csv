@@ -132,7 +132,7 @@ Brgr,Cheezbrgr,Necromancer,18,Iksar,alternate,member,14,19,5,2025-03-02 20:35:33
 Brgr,Cheez,Beastlord,49,Iksar,alternate,member,14,19,5,2025-03-02 20:35:33,2025-03-24 21:44:35
 Brgr,Brgr,Cleric,53,Dark Elf,main,member,14,19,5,2025-03-02 20:35:33,2025-03-24 21:44:35
 Brochure,Brochure,Shaman,65,Vah Shir,main,member,127,627,500,2025-12-22 01:59:03,2026-01-10 18:23:42
-Brochure,Farbod,Wizard,65,Dark Elf,alternate,member,127,627,500,2025-12-22 01:59:03,2026-01-10 18:23:42
+Brochure,Farbod,Wizard,65,Dark Elf,main,member,127,627,500,2025-12-22 01:59:03,2026-01-10 18:23:42
 Brochure,Pamphlet,Enchanter,59,Dark Elf,alternate,member,127,627,500,2025-12-22 01:59:03,2026-01-10 18:23:42
 Brunda,Brierclaw,Druid,61,Wood Elf,alternate,member,129,358,229,2025-09-26 00:44:38,2025-10-19 03:12:05
 Brunda,Aranya,Enchanter,65,Dark Elf,main,member,129,358,229,2025-09-26 00:44:38,2025-10-19 03:12:05
@@ -149,7 +149,7 @@ Canixx,Canixx,Monk,46,Iksar,main,applicant,0,0,0,2026-06-17 04:19:13,
 Carnal,Carnal,Necromancer,52,Dark Elf,main,applicant,0,0,0,2026-01-31 00:22:50,
 Casaka,Casaka,Necromancer,60,Iksar,main,member,8,124,116,2026-01-07 17:39:16,
 Chasaris,Chasaris,Beastlord,65,Iksar,main,member,240,440,200,2026-03-21 18:53:28,2026-05-07 00:13:21
-Chasaris,Marekis,Necromancer,60,Iksar,main,member,240,440,200,2026-03-21 18:53:28,2026-05-07 00:13:21
+Chasaris,Marekis,Necromancer,60,Iksar,alternate,member,240,440,200,2026-03-21 18:53:28,2026-05-07 00:13:21
 Chasaris,Seneldar,Cleric,65,High Elf,alternate,member,240,440,200,2026-03-21 18:53:28,2026-05-07 00:13:21
 Chaunce,Chaunce,Ranger,60,Halfling,main,member,265,265,0,2026-08-10 20:02:38,2026-08-31 12:01:04
 Chaunce,quetzall,Shaman,60,Iksar,alternate,member,265,265,0,2026-08-10 20:02:38,2026-08-31 12:01:04
@@ -173,14 +173,14 @@ Cusswords,Cringe,Druid,65,Half-Elf,alternate,member,184,505,321,2026-04-15 15:27
 Cusswords,Dismy,Beastlord,65,Dark Elf,main,member,184,505,321,2026-04-15 15:27:31,2026-05-07 00:11:32
 Cusswords,Cusswords,Ranger,65,Halfling,main,member,184,505,321,2026-04-15 15:27:31,2026-05-07 00:11:32
 Cyboogie,Cyboogie,Monk,60,Iksar,main,member,59,141,82,2026-06-03 01:22:34,2026-06-22 17:00:32
-Cyrotonic,Cyrotonic,Shaman,60,Iksar,main,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Dryker,Warrior,52,Dwarf,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Sloppyflops,Monk,60,Iksar,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Meowz,Beastlord,34,Vah Shir,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Faith,Cleric,1,Dark Elf,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Thebanker,Warrior,1,Barbarian,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Ambien,Enchanter,65,Dwarf,main,officer,128,1812,1684,2024-10-23 00:29:33,
-Cyrotonic,Grimtonic,Shadow Knight,21,Iksar,alternate,officer,128,1812,1684,2024-10-23 00:29:33,
+Cyrotonic,Cyrotonic,Shaman,60,Iksar,main,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Dryker,Warrior,52,Dwarf,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Sloppyflops,Monk,60,Iksar,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Meowz,Beastlord,34,Vah Shir,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Faith,Cleric,1,Dark Elf,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Thebanker,Warrior,1,Barbarian,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Ambien,Enchanter,65,Dwarf,main,officer,123,1812,1689,2024-10-23 00:29:33,
+Cyrotonic,Grimtonic,Shadow Knight,21,Iksar,alternate,officer,123,1812,1689,2024-10-23 00:29:33,
 Cyttotank,Cyttotank,Warrior,51,Ogre,main,inactive,5,5,0,2025-03-17 00:14:33,
 Daggoth,Daggoth,Beastlord,60,Barbarian,main,applicant,0,0,0,2026-08-28 13:49:06,
 Dagnasty,Dagnasty,Necromancer,60,Iksar,main,former,0,119,119,,
@@ -596,8 +596,8 @@ Plucking,Greenmoist,Shadow Knight,20,Iksar,alternate,member,2,288,286,2026-01-10
 Plucking,Lizor,Monk,38,Iksar,alternate,member,2,288,286,2026-01-10 07:15:06,2026-02-01 04:01:51
 Pmup,Pmup,Cleric,65,High Elf,main,applicant,141,181,40,2026-11-06 12:47:42,
 Poppernug,Poppernug,Shadow Knight,65,Human,main,member,131,409,278,2026-06-23 15:57:25,2026-06-29 17:29:48
-Puarissa,Puarissa,Magician,65,Gnome,main,member,184,971,787,2025-11-30 06:07:10,2025-12-27 01:54:54
-Puarissa,Puarella,Cleric,65,Gnome,main,member,184,971,787,2025-11-30 06:07:10,2025-12-27 01:54:54
+Puarissa,Puarissa,Magician,65,Gnome,main,member,176,971,795,2025-11-30 06:07:10,2025-12-27 01:54:54
+Puarissa,Puarella,Cleric,65,Gnome,main,member,176,971,795,2025-11-30 06:07:10,2025-12-27 01:54:54
 Rainfall,Rainfall,Ranger,60,Wood Elf,main,member,11,224,213,2026-04-10 04:01:18,2026-05-07 00:11:07
 Rakz,Rakz,Beastlord,60,Iksar,main,member,137,204,67,2025-10-21 05:56:45,
 Ramphis,Ramphis,Enchanter,60,Dark Elf,main,applicant,120,230,110,2026-06-06 20:40:15,

@@ -67812,6 +67812,22 @@
       "username_id": "174ff873-a9bf-452b-8606-a129dc2580ad",
       "raid_id": "2930ad01-ef6f-41f9-bb43-5ca95cae644d",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Pulsing Emerald Hoop",
+      "character_id": "cb50dbd6-5965-412c-ac02-38f6be212355",
+      "character_name": "Ambien",
+      "username_id": "5f90bf4e-f11a-475b-91a5-3b88e2bad196",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Gemstone Choker",
+      "character_id": "bf57c216-fa4c-43f2-9e64-1e74cd09eb81",
+      "character_name": "Puarissa",
+      "username_id": "5d09b027-7cd5-4844-9df9-3809a8e74b18",
+      "raid_id": "0d3b01ac-4507-466d-b1f6-1fee31332c24",
+      "item_dkp_value": 8
     }
   ]
 }
