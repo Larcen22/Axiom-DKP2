@@ -67756,6 +67756,22 @@
       "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
       "raid_id": "0e30129e-41c6-42a5-baae-72b2e0592f28",
       "item_dkp_value": 1
+    },
+    {
+      "item": "Ring of Force",
+      "character_id": "ce6d204f-ae68-430f-b8dd-42b8a27bf754",
+      "character_name": "Tayuya",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
+      "item_dkp_value": 16
+    },
+    {
+      "item": "Necklace of Reflected Flames",
+      "character_id": "2df60613-0ac5-498e-88cf-990b6c72c119",
+      "character_name": "Wildwind",
+      "username_id": "7362d831-a964-4c4f-8c8f-d5b7ad2b54da",
+      "raid_id": "50a81d14-9771-488c-b8ad-52817280e4f6",
+      "item_dkp_value": 6
     }
   ]
 }
