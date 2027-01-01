@@ -5791,6 +5791,14 @@
           "level": 59,
           "character_id": "8b707eac-b3af-4cbc-8fc1-a791e6f28465",
           "role": "alternate"
+        },
+        {
+          "name": "Schlorp",
+          "class": "Monk",
+          "race": "Iksar",
+          "level": 47,
+          "character_id": "12b14806-8b4f-4fa4-a385-f675efc07720",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2025-12-22 01:59:03",
