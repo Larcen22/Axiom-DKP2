@@ -11705,6 +11705,14 @@
           "level": 17,
           "character_id": "104438b6-5d30-456f-ba58-35b2ea3dec75",
           "role": "alternate"
+        },
+        {
+          "name": "lolass",
+          "class": "Shadow Knight",
+          "race": "Ogre",
+          "level": 6,
+          "character_id": "a888b369-fcd3-4e64-be0b-9bbbaee3aacd",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-23 19:46:59",
