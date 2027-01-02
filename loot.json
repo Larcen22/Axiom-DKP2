@@ -67924,6 +67924,46 @@
       "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
       "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
       "item_dkp_value": 5
+    },
+    {
+      "item": "Lute of the Flowing Waters",
+      "character_id": "55516dc4-8029-42c8-83ab-ef3f15a9537c",
+      "character_name": "Arrowheart",
+      "username_id": "60daf70e-be94-410a-9a11-48e06298f133",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "item_dkp_value": 1
+    },
+    {
+      "item": "Algae Covered Chainmail",
+      "character_id": "39fbc335-1a5a-4882-8cc6-a9680f1e8fad",
+      "character_name": "boople",
+      "username_id": "8f36b9ea-b909-4780-bf59-36e19c4e165b",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "item_dkp_value": 2
+    },
+    {
+      "item": "Abalone Engraved Tribal Mask",
+      "character_id": "084e9bc8-a1e8-43bc-bbc5-c5275318967e",
+      "character_name": "Uppies",
+      "username_id": "1ee1c764-ea93-4b1c-8e79-a278cf288046",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "item_dkp_value": 4
+    },
+    {
+      "item": "Lute of the Flowing Waters",
+      "character_id": "c52cdb1c-e475-442c-983a-2ca19d6f6381",
+      "character_name": "Redonkulous",
+      "username_id": "677a5501-ab0a-474f-83d9-6ba5528e0922",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Elemental Silk Sleeve Pattern",
+      "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
+      "character_name": "Gargalondies",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "item_dkp_value": 4
     }
   ]
 }
