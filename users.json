@@ -105,6 +105,14 @@
           "role": "main",
           "level": 58,
           "race": "Human"
+        },
+        {
+          "name": "elwind",
+          "class": "Rogue",
+          "race": "Gnome",
+          "level": 19,
+          "character_id": "4acfe194-1d06-4d13-b540-dd077d98076f",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-02-11 20:05:23",
