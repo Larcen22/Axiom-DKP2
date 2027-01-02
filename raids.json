@@ -315794,6 +315794,46 @@
       "unclaimed": [],
       "channel_id": "1587637779376902175",
       "summary_message_id": "1587637793385877595"
+    },
+    {
+      "raid_name": "New Years on time",
+      "date": "2027-01-01",
+      "raid_id": "1fe1b818-e622-40cb-a95b-8a65b6905ce2",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1588728477488521339",
+      "summary_message_id": "1588728490214293597"
+    },
+    {
+      "raid_name": "New Years 1",
+      "date": "2027-01-01",
+      "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1588728506567893157",
+      "summary_message_id": "1588728522887790758"
+    },
+    {
+      "raid_name": "New Years 2",
+      "date": "2027-01-01",
+      "raid_id": "a6728d53-3bf5-48b8-87fe-61e664de91c2",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1588728538515644467",
+      "summary_message_id": "1588728553502015581"
+    },
+    {
+      "raid_name": "New Years 3",
+      "date": "2027-01-01",
+      "raid_id": "7806d9aa-ea98-48b8-9379-372435fb5efb",
+      "raid_dkp_value": 1,
+      "attendees": [],
+      "unclaimed": [],
+      "channel_id": "1588728587064709151",
+      "summary_message_id": "1588728602747215933"
     }
   ]
 }
