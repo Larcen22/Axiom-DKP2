@@ -67964,6 +67964,38 @@
       "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
       "raid_id": "71e29349-790e-4f02-a1ef-540776d302d0",
       "item_dkp_value": 4
+    },
+    {
+      "item": "Elemental Silk Bracelet Pattern",
+      "character_id": "1a06e783-ffe2-4bc6-8218-fda616bd8091",
+      "character_name": "Gargalondies",
+      "username_id": "4faeabef-a082-4d9c-a4a3-092ec6d086f6",
+      "raid_id": "a6728d53-3bf5-48b8-87fe-61e664de91c2",
+      "item_dkp_value": 6
+    },
+    {
+      "item": "Elemental Silk Bracelet Pattern",
+      "character_id": "262a1c2b-93ab-4457-aa82-a5e0f77310cb",
+      "character_name": "Sylex",
+      "username_id": "ab3fb80a-d69a-4090-bb9f-e26b3db5cd3f",
+      "raid_id": "a6728d53-3bf5-48b8-87fe-61e664de91c2",
+      "item_dkp_value": 5
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "396c15fa-de8a-4555-94bc-cb8ac4f7294a",
+      "character_name": "Bigdumb",
+      "username_id": "bca8307a-5dc5-4482-9161-9f096e460352",
+      "raid_id": "a6728d53-3bf5-48b8-87fe-61e664de91c2",
+      "item_dkp_value": 7
+    },
+    {
+      "item": "Elemental Gauntlet Mold",
+      "character_id": "77815c84-4c65-41ff-be93-38c8156d4ba0",
+      "character_name": "Maura",
+      "username_id": "ecf7efef-2541-4f33-881c-eadf1b969a8e",
+      "raid_id": "a6728d53-3bf5-48b8-87fe-61e664de91c2",
+      "item_dkp_value": 5
     }
   ]
 }
