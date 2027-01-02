@@ -11721,6 +11721,22 @@
           "level": 7,
           "character_id": "a888b369-fcd3-4e64-be0b-9bbbaee3aacd",
           "role": "alternate"
+        },
+        {
+          "name": "Alexas",
+          "class": "Magician",
+          "race": "Human",
+          "level": 37,
+          "character_id": "f965ce23-e946-47b6-b76a-b2bbb2607b2e",
+          "role": "alternate"
+        },
+        {
+          "name": "Kalie",
+          "class": "Cleric",
+          "race": "High Elf",
+          "level": 37,
+          "character_id": "88b13ac1-ba74-40be-a061-b94025e348c8",
+          "role": "alternate"
         }
       ],
       "ApplicationDate": "2026-12-23 19:46:59",
